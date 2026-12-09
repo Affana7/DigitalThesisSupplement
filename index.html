@@ -1,12 +1,25 @@
 <!doctype html>
-<html lang="el">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ηλιοστάτες στο παλαιό λατομείο — Αθανάσιος Κυνηγός</title>
+  <title>Heliostats on the old quarry — Athanasios Kynigos</title>
   <meta name="description" content="Ψηφιακό παράρτημα. Ηλιοθερμικός σταθμός στο παλαιό λατομείο της ΑΓΕΤ Ηρακλής, Βόλος. A heliostat field for the AGET Heracles cement plant.">
   <meta name="author" content="Athanasios Kynigos">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#ffffff">
+  <script>
+    try {
+      var chosenLang = localStorage.getItem("hts-lang-v2");
+      var chosenTheme = localStorage.getItem("hts-theme-v2");
+      var queryLang = new URLSearchParams(location.search).get("lang");
+      if (queryLang === "el" || queryLang === "en") chosenLang = queryLang;
+      if (chosenLang === "el" || chosenLang === "en") document.documentElement.lang = chosenLang;
+      if (chosenTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", "#000000");
+      }
+    } catch (err) {}
+  </script>
   <meta property="og:title" content="Ηλιοστάτες στο παλαιό λατομείο">
   <meta property="og:description" content="Προκαταρκτική μελέτη ηλιοθερμικού σταθμού για την ΑΓΕΤ Ηρακλής. Heliostat–tower study for AGET Heracles, Volos.">
   <meta property="og:type" content="website">
@@ -37,9 +50,15 @@
       <a href="#close"><span data-lang="el">Μετά</span><span data-lang="en">After</span></a>
     </nav>
     <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-set-lang="el" aria-pressed="true">EL</button>
-      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-set-lang="el" aria-pressed="false">EL</button>
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
     </div>
+    <button type="button" class="theme" data-set-theme aria-pressed="true">
+      <span class="theme-to-light" data-lang="el">Φωτεινό</span>
+      <span class="theme-to-light" data-lang="en">Light</span>
+      <span class="theme-to-dark" data-lang="el">Σκοτεινό</span>
+      <span class="theme-to-dark" data-lang="en">Dark</span>
+    </button>
   </header>
 
   <main id="top">

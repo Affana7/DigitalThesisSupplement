@@ -1,5 +1,5 @@
 (function () {
-  var key = "hts-lang";
+  var key = "hts-lang-v2";
   var titles = {
     el: "Ηλιοστάτες στο παλαιό λατομείο — Αθανάσιος Κυνηγός",
     en: "Heliostats on the old quarry — Athanasios Kynigos"
@@ -25,17 +25,49 @@
     }
   }
 
-  var initial = "el";
+  var initial = "en";
   try {
-    initial = new URLSearchParams(location.search).get("lang") || localStorage.getItem(key) || "el";
+    initial = new URLSearchParams(location.search).get("lang") || localStorage.getItem(key) || "en";
   } catch (err) {
-    initial = "el";
+    initial = "en";
   }
   applyLang(initial);
 
   document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       applyLang(btn.getAttribute("data-set-lang"));
+    });
+  });
+
+  var themeKey = "hts-theme-v2";
+
+  function applyTheme(theme) {
+    var light = theme === "light";
+    document.documentElement.setAttribute("data-theme", light ? "light" : "dark");
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", light ? "#ffffff" : "#000000");
+    document.querySelectorAll("[data-set-theme]").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", light ? "true" : "false");
+    });
+    try {
+      localStorage.setItem(themeKey, light ? "light" : "dark");
+    } catch (err) {
+      /* Storage can be blocked. The choice still applies to this view. */
+    }
+  }
+
+  var theme = "light";
+  try {
+    theme = localStorage.getItem(themeKey) || "light";
+  } catch (err) {
+    theme = "light";
+  }
+  applyTheme(theme);
+
+  document.querySelectorAll("[data-set-theme]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var on = document.documentElement.getAttribute("data-theme") === "light";
+      applyTheme(on ? "dark" : "light");
     });
   });
 
