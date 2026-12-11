@@ -86,9 +86,10 @@
     var title = el.getAttribute("data-title") || "Film";
     var id = vimeoId(el.getAttribute("data-vimeo"));
     var file = (el.getAttribute("data-file") || "").trim();
+    var start = el.getAttribute("data-start") || "0";
     if (id) {
       var frame = document.createElement("iframe");
-      frame.src = "https://player.vimeo.com/video/" + id + "?dnt=1&title=0&byline=0&portrait=0";
+      frame.src = "https://player.vimeo.com/video/" + id + "?dnt=1&autoplay=1&muted=1&loop=1&title=0&byline=0&portrait=0&controls=1#t=" + start + "s";
       frame.title = title;
       frame.allow = "autoplay; fullscreen; picture-in-picture; clipboard-write";
       frame.setAttribute("allowfullscreen", "");

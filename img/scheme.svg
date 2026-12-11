@@ -1,0 +1,3374 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Δημιουργήθηκε από το Microsoft Visio, SVG Export PreHeater-Πύργος-Kiln+.svg Page-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="11.3189in" height="6.69291in"
+		viewBox="0 0 814.961 481.89" xml:space="preserve" color-interpolation-filters="sRGB" class="st26">
+	<v:documentProperties v:langID="1032" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(1):26"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st2 {fill:none;stroke:#ffff00;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st3 {fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st4 {fill:#000000;font-family:Calibri;font-size:1.00001em}
+		.st5 {fill:#ffff00;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st6 {fill:#000000;font-family:Calibri;font-size:1.33333em}
+		.st7 {marker-end:url(#mrkr4-22);stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st8 {fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-opacity:1;stroke-width:0.29411764705882}
+		.st9 {fill:#ff0000;font-family:Calibri;font-size:1.16666em}
+		.st10 {fill:url(#ptrn8-32);shape-rendering:crispEdges;stroke:#3f3f3f;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st11 {fill:#ffffff;font-family:Calibri;font-size:1.33333em}
+		.st12 {fill:#ff5300;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:6.375}
+		.st13 {fill:#bfbfbf;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st14 {fill:#7f7f7f;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st15 {fill:#3f3f3f;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st16 {marker-end:url(#mrkr4-355);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st17 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.11764705882353}
+		.st18 {fill:#d8d8d8;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st19 {fill:#ff00ff;fill-opacity:0;stroke:#5297d4;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:0;stroke-width:0.75}
+		.st20 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st21 {marker-end:url(#mrkr4-785);stroke:#ffc000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st22 {fill:#ffc000;fill-opacity:1;stroke:#ffc000;stroke-opacity:1;stroke-width:0.11764705882353}
+		.st23 {fill:#ff0000;stroke:#ff0000;stroke-linecap:butt;stroke-width:0.25}
+		.st24 {fill:#0070c0;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st25 {fill:#ffffff;font-family:Calibri;font-size:1.16666em}
+		.st26 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<pattern id="ptrn8-32" v:fillPattern="8" v:foreground="#7f7f7f" v:background="#ffffff" patternUnits="userSpaceOnUse"
+				width="6" height="6" viewBox="0 0 64 64">
+			<image x="0" y="0" width="64" height="64"
+					xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEE0AABBNAWeMAeAAAAAeSURBVChTY/j/////+vp6OEbnM+CSgPEZcEkMKRMAboq3AU0v3UEAAAAASUVORK5CYII="/>
+		</pattern>
+	</defs>
+	<defs id="Markers">
+		<g id="lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr4-22" class="st8" v:arrowType="4" v:arrowSize="1" v:setback="6.8" refX="-6.8" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-3.4,-3.4) "/>
+		</marker>
+		<marker id="mrkr4-355" class="st17" v:arrowType="4" v:arrowSize="1" v:setback="17" refX="-17" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-8.5000000000001,-8.5000000000001) "/>
+		</marker>
+		<marker id="mrkr4-785" class="st22" v:arrowType="4" v:arrowSize="1" v:setback="17" refX="-17" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-8.5000000000001,-8.5000000000001) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<v:userDefs>
+			<v:ud v:nameU="PEHideTags"/>
+		</v:userDefs>
+		<title>Σελίδα-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="Δίκτυο σωληνώσεων" v:index="0"/>
+		<v:layer v:name="Γραμμή σύνδεσης" v:index="1"/>
+		<v:layer v:name="Δεδομένα γραφικών" v:index="2"/>
+		<v:layer v:name="Σχόλια" v:index="3"/>
+		<g id="shape1007-1" v:mID="1007" v:groupContext="shape" transform="translate(7.49311,-161.695)">
+			<title>Ορθογώνιο.1007</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="413.858" width="52.4075" height="68.0315" class="st1"/>
+		</g>
+		<g id="shape1008-3" v:mID="1008" v:groupContext="shape" transform="translate(353.745,-326.104)">
+			<title>Ορθογώνιο.1008</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="413.858" width="113.386" height="68.0315" class="st2"/>
+		</g>
+		<g id="shape6-5" v:mID="6" v:groupContext="shape" transform="translate(-173.724,-94.3746) rotate(-29)">
+			<title>Παραλληλόγραμμο</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 481.89 L335.92 481.89 L377.19 407.6 L41.27 407.6 L0 481.89 Z" class="st3"/>
+		</g>
+		<g id="shape7-7" v:mID="7" v:groupContext="shape" transform="translate(1.41732,-154.794)">
+			<title>Ορθογώνιο.7</title>
+			<desc>Preheater</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="29.0551" cy="441.802" width="63.78" height="35.4331"/>
+			<rect x="0" y="396.85" width="58.4833" height="85.0394" class="st3"/>
+			<text x="4.78" y="445.4" class="st4" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Preheater</text>		</g>
+		<g id="shape8-10" v:mID="8" v:groupContext="shape" transform="translate(913.354,-139.543) rotate(29) scale(-1,1)">
+			<title>Παραλληλόγραμμο.8</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 481.89 L243.03 481.89 L284.26 407.6 L41.23 407.6 L0 481.89 Z" class="st3"/>
+		</g>
+		<g id="shape1-12" v:mID="1" v:groupContext="shape" transform="translate(353.745,-317.677)">
+			<title>Ορθογώνιο</title>
+			<desc>Solar Receiver</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.6929" cy="439.37" width="113.39" height="85.0394"/>
+			<rect x="0" y="396.85" width="113.386" height="85.0394" class="st5"/>
+			<text x="10.63" y="444.17" class="st6" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Solar Receiver</text>		</g>
+		<g id="shape1006-15" v:mID="1006" v:groupContext="shape" transform="translate(681.21,-207.049)">
+			<title>Ορθογώνιο.1006</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="413.858" width="124.661" height="68.0315" class="st1"/>
+		</g>
+		<g id="shape1009-17" v:mID="1009" v:groupContext="shape" v:layerMember="1"
+				transform="translate(589.042,508.293) rotate(150.772)">
+			<title>Ενδιάμεσο βέλος.1009</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M336.71 481.89 L0 481.89 L163.26 481.89" class="st7"/>
+		</g>
+		<g id="shape1010-23" v:mID="1010" v:groupContext="shape" v:layerMember="0"
+				transform="translate(445.583,627.166) rotate(-150.92)">
+			<title>Ενδιάμεσο βέλος.1010</title>
+			<desc>900oC</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="121.668" cy="469.488" width="70.01" height="24.8035" transform="rotate(180)"/>
+			<path d="M243.34 481.89 L0 481.89 L116.57 481.89" class="st7"/>
+			<text x="-139.73" y="-465.29" transform="rotate(180)" class="st9" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>900oC</text>		</g>
+		<g id="shape2-29" v:mID="2" v:groupContext="shape" transform="translate(353.745,-3.94677)">
+			<title>Ορθογώνιο.2</title>
+			<desc>TOWER</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.6929" cy="325.025" width="113.39" height="313.73"/>
+			<rect x="0" y="168.16" width="113.386" height="313.73" class="st10"/>
+			<text x="32.13" y="329.83" class="st11" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>TOWER</text>		</g>
+		<g id="group1013-34" transform="translate(679.793,-199.963)" v:mID="1013" v:groupContext="group">
+			<title>Φύλλο.1013</title>
+			<g id="group9-35" transform="translate(481.89,396.85) rotate(90)" v:mID="9" v:groupContext="group">
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<title>Κύλινδρος</title>
+				<desc>Kiln</desc>
+				<g id="shape10-36" v:mID="10" v:groupContext="shape">
+					<title>Φύλλο.10</title>
+					<v:userDefs>
+						<v:ud v:nameU="ControlHalfHeight" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="FillForegnd" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="ControlHalfHeight" v:prompt="" v:val="VT0(0):1"/>
+					</v:userDefs>
+					<path d="M0 481.89 L85.04 481.89 L85.04 378.49 L0 378.49 L0 481.89 Z" class="st3"/>
+				</g>
+				<g id="shape9-38" v:mID="9" v:groupContext="groupContent">
+					<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+					<v:textRect cx="42.5197" cy="435.182" width="85.04" height="82.2047" transform="rotate(-90)"/>
+					<ellipse cx="42.5197" cy="378.489" rx="42.5197" ry="5.68434E-14" class="st3"/>
+					<text x="-447.21" y="47.32" transform="rotate(-90)" class="st6" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Kiln</text>				</g>
+			</g>
+			<g id="group1011-41" transform="translate(-378.489,449.291) rotate(-90)" v:mID="1011" v:groupContext="group">
+				<title>Φωτιά.1011</title>
+				<g id="shape1012-42" v:mID="1012" v:groupContext="shape">
+					<title>Φύλλο.1012</title>
+					<path d="M18.65 470.15 C20.24 471.9 20.14 474.88 18.96 476.77 C17.41 479.95 13.73 481.89 9.86 481.89 C9.86 481.89
+								 9.89 480 7.4 477.47 C4.9 474.94 6.05 471.28 6.05 471.28 C2.07 474.71 3.02 478.37 4.03 480.29 C1.8
+								 479.27 -1.47 475.02 0.72 470.58 C1.16 469.68 2.61 468.13 4.77 466.64 C6.93 465.14 10.7 461.57 8.24
+								 457.69 C13.67 459.66 16.06 465.37 12.79 469 C11.34 470.74 12.15 472.77 14.24 473.39 C16.73 474.23
+								 19.26 472.21 18.65 470.15 Z" class="st12"/>
+				</g>
+			</g>
+		</g>
+		<g id="shape1014-44" v:mID="1014" v:groupContext="shape" transform="translate(783.194,-199.963)">
+			<title>Ορθογώνιο.1014</title>
+			<desc>Cooler</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="15.0945" cy="440.787" width="79.38" height="30.189" transform="rotate(-90)"/>
+			<rect x="0" y="396.85" width="30.1889" height="85.0394" class="st3"/>
+			<text x="-462.1" y="19.89" transform="rotate(-90)" class="st6" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Cooler</text>		</g>
+		<g id="shape1019-47" v:mID="1019" v:groupContext="shape" v:layerMember="0"
+				transform="translate(779.521,688.685) rotate(-179.563)">
+			<title>Ενδιάμεσο βέλος.1019</title>
+			<desc>1450oC</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="51.702" cy="469.488" width="70.01" height="24.8035" transform="rotate(180)"/>
+			<path d="M103.4 481.89 L0 481.89 L46.6 481.89" class="st7"/>
+			<text x="-73.32" y="-465.29" transform="rotate(180)" class="st9" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>1450oC</text>		</g>
+		<g id="shape1021-53" v:mID="1021" v:groupContext="shape" v:layerMember="0"
+				transform="translate(467.131,569.644) rotate(180)">
+			<title>Ενδιάμεσο βέλος.1021</title>
+			<desc>1500oC</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.6929" cy="469.488" width="70.01" height="24.8035" transform="rotate(180)"/>
+			<path d="M113.39 481.89 L0 481.89 L51.59 481.89" class="st7"/>
+			<text x="-78.31" y="-465.29" transform="rotate(180)" class="st9" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>1500oC</text>		</g>
+		<g id="shape1022-59" v:mID="1022" v:groupContext="shape" v:layerMember="2" transform="translate(47.6033,-161.695)">
+			<title>Έλλειψη.1022</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1023-61" v:mID="1023" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-195.834,-101.188) rotate(-30)">
+			<title>Έλλειψη.1023</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1024-63" v:mID="1024" v:groupContext="shape" v:layerMember="2" transform="translate(34.8474,-164.529)">
+			<title>Έλλειψη.1024</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1025-65" v:mID="1025" v:groupContext="shape" v:layerMember="2" transform="translate(32.5797,-161.695)">
+			<title>Έλλειψη.1025</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1026-67" v:mID="1026" v:groupContext="shape" v:layerMember="2" transform="translate(47.6033,-164.813)">
+			<title>Έλλειψη.1026</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1027-69" v:mID="1027" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-295.829,-19.7141) rotate(-45)">
+			<title>Έλλειψη.1027</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1028-71" v:mID="1028" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-187.614,-98.6373) rotate(-30)">
+			<title>Έλλειψη.1028</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1029-73" v:mID="1029" v:groupContext="shape" v:layerMember="2" transform="translate(38.249,-161.695)">
+			<title>Έλλειψη.1029</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1030-75" v:mID="1030" v:groupContext="shape" v:layerMember="2"
+				transform="translate(280.202,-102.039) rotate(30)">
+			<title>Έλλειψη.1030</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1031-77" v:mID="1031" v:groupContext="shape" v:layerMember="2" transform="translate(54.7982,-161.695)">
+			<title>Έλλειψη.1031</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1032-79" v:mID="1032" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-166.566,-105.614) rotate(-30)">
+			<title>Έλλειψη.1032</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1033-81" v:mID="1033" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-347.136,68.5044) rotate(-60)">
+			<title>Έλλειψη.1033</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1034-83" v:mID="1034" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-179.031,-101.691) rotate(-30)">
+			<title>Έλλειψη.1034</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1035-85" v:mID="1035" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-179.577,-98.1027) rotate(-30)">
+			<title>Έλλειψη.1035</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1036-87" v:mID="1036" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-168.125,-108.315) rotate(-30)">
+			<title>Έλλειψη.1036</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1037-89" v:mID="1037" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-392.997,189.061) rotate(-75)">
+			<title>Έλλειψη.1037</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1038-91" v:mID="1038" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-338.742,66.6036) rotate(-60)">
+			<title>Έλλειψη.1038</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1039-93" v:mID="1039" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-174.667,-100.937) rotate(-30)">
+			<title>Έλλειψη.1039</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1040-95" v:mID="1040" v:groupContext="shape" v:layerMember="2" transform="translate(64.6982,-170.25)">
+			<title>Έλλειψη.1040</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1041-97" v:mID="1041" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-160.335,-109.212) rotate(-30)">
+			<title>Έλλειψη.1041</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1102-99" transform="translate(-160.335,-109.212) rotate(-30)" v:mID="1102" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1102</title>
+			<g id="shape1042-100" v:mID="1042" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1042</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1043-102" v:mID="1043" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-228.414,60.5064) rotate(-30)">
+				<title>Έλλειψη.1043</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1044-104" v:mID="1044" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1044</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1045-106" v:mID="1045" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1045</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1046-108" v:mID="1046" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,-3.1181)">
+				<title>Έλλειψη.1046</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1047-110" v:mID="1047" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1047</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 -0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1048-112" v:mID="1048" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1048</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1049-114" v:mID="1049" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1049</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1050-116" v:mID="1050" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1050</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1051-118" v:mID="1051" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1051</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="group1123-120" transform="translate(103.947,-188.139)" v:mID="1123" v:groupContext="group" v:layerMember="2">
+			<title>Φύλλο.1123</title>
+			<g id="shape1103-121" v:mID="1103" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-226.926,57.8492) rotate(-30)">
+				<title>Έλλειψη.1103</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1104-123" v:mID="1104" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-407.496,231.968) rotate(-60)">
+				<title>Έλλειψη.1104</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1105-125" v:mID="1105" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-239.39,61.7723) rotate(-30)">
+				<title>Έλλειψη.1105</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1106-127" v:mID="1106" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-239.936,65.361) rotate(-30)">
+				<title>Έλλειψη.1106</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1107-129" v:mID="1107" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-228.485,55.1488) rotate(-30)">
+				<title>Έλλειψη.1107</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1108-131" v:mID="1108" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-453.357,352.524) rotate(-75)">
+				<title>Έλλειψη.1108</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1109-133" v:mID="1109" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-399.101,230.067) rotate(-60)">
+				<title>Έλλειψη.1109</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1110-135" v:mID="1110" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-235.027,62.5264) rotate(-30)">
+				<title>Έλλειψη.1110</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1111-137" v:mID="1111" v:groupContext="shape" v:layerMember="2" transform="translate(4.33895,-6.78671)">
+				<title>Έλλειψη.1111</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="group1112-139" transform="translate(-220.695,54.2517) rotate(-30)" v:mID="1112" v:groupContext="group"
+					v:layerMember="2">
+				<title>Φύλλο.1112</title>
+				<g id="shape1113-140" v:mID="1113" v:groupContext="shape" v:layerMember="2"
+						transform="translate(15.0236,5.68434E-14)">
+					<title>Έλλειψη.1042</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1114-142" v:mID="1114" v:groupContext="shape" v:layerMember="2"
+						transform="translate(-228.414,60.5064) rotate(-30)">
+					<title>Έλλειψη.1043</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+				</g>
+				<g id="shape1115-144" v:mID="1115" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+					<title>Έλλειψη.1044</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1116-146" v:mID="1116" v:groupContext="shape" v:layerMember="2">
+					<title>Έλλειψη.1045</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st14"/>
+				</g>
+				<g id="shape1117-148" v:mID="1117" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,-3.1181)">
+					<title>Έλλειψη.1046</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st15"/>
+				</g>
+				<g id="shape1118-150" v:mID="1118" v:groupContext="shape" v:layerMember="2"
+						transform="translate(-328.409,141.981) rotate(-45)">
+					<title>Έλλειψη.1047</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+				</g>
+				<g id="shape1119-152" v:mID="1119" v:groupContext="shape" v:layerMember="2"
+						transform="translate(-220.194,63.0575) rotate(-30)">
+					<title>Έλλειψη.1048</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1120-154" v:mID="1120" v:groupContext="shape" v:layerMember="2"
+						transform="translate(5.66929,5.68434E-14)">
+					<title>Έλλειψη.1049</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st15"/>
+				</g>
+				<g id="shape1121-156" v:mID="1121" v:groupContext="shape" v:layerMember="2"
+						transform="translate(247.623,59.656) rotate(30)">
+					<title>Έλλειψη.1050</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1122-158" v:mID="1122" v:groupContext="shape" v:layerMember="2"
+						transform="translate(22.2185,5.68434E-14)">
+					<title>Έλλειψη.1051</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+				</g>
+			</g>
+		</g>
+		<g id="group1144-160" transform="translate(147.488,-212.233)" v:mID="1144" v:groupContext="group" v:layerMember="2">
+			<title>Φύλλο.1144</title>
+			<g id="shape1124-161" v:mID="1124" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-226.926,57.8492) rotate(-30)">
+				<title>Έλλειψη.1124</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1125-163" v:mID="1125" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-407.496,231.968) rotate(-60)">
+				<title>Έλλειψη.1125</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1126-165" v:mID="1126" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-239.39,61.7723) rotate(-30)">
+				<title>Έλλειψη.1126</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1127-167" v:mID="1127" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-239.936,65.361) rotate(-30)">
+				<title>Έλλειψη.1127</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1128-169" v:mID="1128" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-228.485,55.1488) rotate(-30)">
+				<title>Έλλειψη.1128</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1129-171" v:mID="1129" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-453.357,352.524) rotate(-75)">
+				<title>Έλλειψη.1129</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1130-173" v:mID="1130" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-399.101,230.067) rotate(-60)">
+				<title>Έλλειψη.1130</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1131-175" v:mID="1131" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-235.027,62.5264) rotate(-30)">
+				<title>Έλλειψη.1131</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1132-177" v:mID="1132" v:groupContext="shape" v:layerMember="2" transform="translate(4.33895,-6.78671)">
+				<title>Έλλειψη.1132</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="group1133-179" transform="translate(-220.695,54.2517) rotate(-30)" v:mID="1133" v:groupContext="group"
+					v:layerMember="2">
+				<title>Φύλλο.1133</title>
+				<g id="shape1134-180" v:mID="1134" v:groupContext="shape" v:layerMember="2"
+						transform="translate(15.0236,5.68434E-14)">
+					<title>Έλλειψη.1042</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1135-182" v:mID="1135" v:groupContext="shape" v:layerMember="2"
+						transform="translate(-228.414,60.5064) rotate(-30)">
+					<title>Έλλειψη.1043</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+				</g>
+				<g id="shape1136-184" v:mID="1136" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+					<title>Έλλειψη.1044</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1137-186" v:mID="1137" v:groupContext="shape" v:layerMember="2">
+					<title>Έλλειψη.1045</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st14"/>
+				</g>
+				<g id="shape1138-188" v:mID="1138" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,-3.1181)">
+					<title>Έλλειψη.1046</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st15"/>
+				</g>
+				<g id="shape1139-190" v:mID="1139" v:groupContext="shape" v:layerMember="2"
+						transform="translate(-328.409,141.981) rotate(-45)">
+					<title>Έλλειψη.1047</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+				</g>
+				<g id="shape1140-192" v:mID="1140" v:groupContext="shape" v:layerMember="2"
+						transform="translate(-220.194,63.0575) rotate(-30)">
+					<title>Έλλειψη.1048</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1141-194" v:mID="1141" v:groupContext="shape" v:layerMember="2"
+						transform="translate(5.66929,5.68434E-14)">
+					<title>Έλλειψη.1049</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st15"/>
+				</g>
+				<g id="shape1142-196" v:mID="1142" v:groupContext="shape" v:layerMember="2"
+						transform="translate(247.623,59.656) rotate(30)">
+					<title>Έλλειψη.1050</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1143-198" v:mID="1143" v:groupContext="shape" v:layerMember="2"
+						transform="translate(22.2185,5.68434E-14)">
+					<title>Έλλειψη.1051</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+				</g>
+			</g>
+		</g>
+		<g id="shape1145-200" v:mID="1145" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-35.4541,-178.964) rotate(-30)">
+			<title>Έλλειψη.1145</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1146-202" v:mID="1146" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-216.024,-4.84482) rotate(-60)">
+			<title>Έλλειψη.1146</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1147-204" v:mID="1147" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-47.9183,-175.041) rotate(-30)">
+			<title>Έλλειψη.1147</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1148-206" v:mID="1148" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-48.4649,-171.452) rotate(-30)">
+			<title>Έλλειψη.1148</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1149-208" v:mID="1149" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-37.0131,-181.664) rotate(-30)">
+			<title>Έλλειψη.1149</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1150-210" v:mID="1150" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-261.885,115.712) rotate(-75)">
+			<title>Έλλειψη.1150</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1151-212" v:mID="1151" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-207.629,-6.74566) rotate(-60)">
+			<title>Έλλειψη.1151</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1152-214" v:mID="1152" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-43.5552,-174.287) rotate(-30)">
+			<title>Έλλειψη.1152</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1153-216" v:mID="1153" v:groupContext="shape" v:layerMember="2" transform="translate(195.811,-243.6)">
+			<title>Έλλειψη.1153</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1154-218" transform="translate(-29.2231,-182.561) rotate(-30)" v:mID="1154" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1154</title>
+			<g id="shape1155-219" v:mID="1155" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1042</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1156-221" v:mID="1156" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-228.414,60.5064) rotate(-30)">
+				<title>Έλλειψη.1043</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1157-223" v:mID="1157" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1044</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1158-225" v:mID="1158" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1045</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1159-227" v:mID="1159" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,-3.1181)">
+				<title>Έλλειψη.1046</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1160-229" v:mID="1160" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1047</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 -0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1161-231" v:mID="1161" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1048</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1162-233" v:mID="1162" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1049</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1163-235" v:mID="1163" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1050</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1164-237" v:mID="1164" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1051</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1165-239" v:mID="1165" v:groupContext="shape" v:layerMember="2"
+				transform="translate(7.76434,-203.058) rotate(-30)">
+			<title>Έλλειψη.1165</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1166-241" v:mID="1166" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-172.806,-28.9393) rotate(-60)">
+			<title>Έλλειψη.1166</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1167-243" v:mID="1167" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-4.69993,-199.135) rotate(-30)">
+			<title>Έλλειψη.1167</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1168-245" v:mID="1168" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-5.24651,-195.546) rotate(-30)">
+			<title>Έλλειψη.1168</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1169-247" v:mID="1169" v:groupContext="shape" v:layerMember="2"
+				transform="translate(6.20529,-205.759) rotate(-30)">
+			<title>Έλλειψη.1169</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1170-249" v:mID="1170" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-218.667,91.6171) rotate(-75)">
+			<title>Έλλειψη.1170</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1171-251" v:mID="1171" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-164.411,-30.8401) rotate(-60)">
+			<title>Έλλειψη.1171</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1172-253" v:mID="1172" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-0.336764,-198.381) rotate(-30)">
+			<title>Έλλειψη.1172</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1173-255" v:mID="1173" v:groupContext="shape" v:layerMember="2" transform="translate(239.029,-267.694)">
+			<title>Έλλειψη.1173</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1174-257" transform="translate(13.9953,-206.656) rotate(-30)" v:mID="1174" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1174</title>
+			<g id="shape1175-258" v:mID="1175" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1042</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1176-260" v:mID="1176" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-228.414,60.5064) rotate(-30)">
+				<title>Έλλειψη.1043</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1177-262" v:mID="1177" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1044</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1178-264" v:mID="1178" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1045</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1179-266" v:mID="1179" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,-3.1181)">
+				<title>Έλλειψη.1046</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1180-268" v:mID="1180" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1047</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 -0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1181-270" v:mID="1181" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1048</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1182-272" v:mID="1182" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1049</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1183-274" v:mID="1183" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1050</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1184-276" v:mID="1184" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1051</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1185-278" v:mID="1185" v:groupContext="shape" v:layerMember="2"
+				transform="translate(51.352,-227.153) rotate(-30)">
+			<title>Έλλειψη.1185</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1186-280" v:mID="1186" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-129.218,-53.0338) rotate(-60)">
+			<title>Έλλειψη.1186</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1187-282" v:mID="1187" v:groupContext="shape" v:layerMember="2"
+				transform="translate(38.8877,-223.23) rotate(-30)">
+			<title>Έλλειψη.1187</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1188-284" v:mID="1188" v:groupContext="shape" v:layerMember="2"
+				transform="translate(38.3411,-219.641) rotate(-30)">
+			<title>Έλλειψη.1188</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1189-286" v:mID="1189" v:groupContext="shape" v:layerMember="2"
+				transform="translate(49.7929,-229.853) rotate(-30)">
+			<title>Έλλειψη.1189</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1190-288" v:mID="1190" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-175.079,67.5226) rotate(-75)">
+			<title>Έλλειψη.1190</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1191-290" v:mID="1191" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-120.823,-54.9346) rotate(-60)">
+			<title>Έλλειψη.1191</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1192-292" v:mID="1192" v:groupContext="shape" v:layerMember="2"
+				transform="translate(43.2509,-222.476) rotate(-30)">
+			<title>Έλλειψη.1192</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1193-294" v:mID="1193" v:groupContext="shape" v:layerMember="2" transform="translate(282.617,-291.789)">
+			<title>Έλλειψη.1193</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1194-296" transform="translate(57.5829,-230.75) rotate(-30)" v:mID="1194" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1194</title>
+			<g id="shape1195-297" v:mID="1195" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1042</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1196-299" v:mID="1196" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-228.414,60.5064) rotate(-30)">
+				<title>Έλλειψη.1043</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1197-301" v:mID="1197" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1044</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1198-303" v:mID="1198" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1045</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1199-305" v:mID="1199" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,-3.1181)">
+				<title>Έλλειψη.1046</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1200-307" v:mID="1200" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1047</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 -0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1201-309" v:mID="1201" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1048</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1202-311" v:mID="1202" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1049</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1203-313" v:mID="1203" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1050</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1204-315" v:mID="1204" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1051</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1206-317" v:mID="1206" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-140.453,-45.7164) rotate(-60)">
+			<title>Έλλειψη.1206</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1208-319" v:mID="1208" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-9.49847,-197.531) rotate(-30)">
+			<title>Έλλειψη.1208</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1209-321" v:mID="1209" v:groupContext="shape" v:layerMember="2"
+				transform="translate(77.4255,-246.039) rotate(-30)">
+			<title>Έλλειψη.1209</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1210-323" v:mID="1210" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-92.3868,682.653) rotate(-150)">
+			<title>Έλλειψη.1210</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1212-325" v:mID="1212" v:groupContext="shape" v:layerMember="2" transform="translate(186.784,-238.57)">
+			<title>Έλλειψη.1212</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="group1214-327" transform="translate(81.9778,-244.438) rotate(-30)" v:mID="1214" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1214</title>
+			<g id="shape1215-328" v:mID="1215" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1042</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1216-330" v:mID="1216" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-228.414,60.5064) rotate(-30)">
+				<title>Έλλειψη.1043</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1217-332" v:mID="1217" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1044</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1218-334" v:mID="1218" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1045</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1219-336" v:mID="1219" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,-3.1181)">
+				<title>Έλλειψη.1046</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1220-338" v:mID="1220" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1047</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 -0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1221-340" v:mID="1221" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1048</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1222-342" v:mID="1222" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1049</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1223-344" v:mID="1223" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1050</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1224-346" v:mID="1224" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1051</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1225-348" v:mID="1225" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-239.136,-47.6928) rotate(-45)">
+			<title>Έλλειψη.1225</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1005-350" v:mID="1005" v:groupContext="shape" v:layerMember="0"
+				transform="translate(-175.396,-100.344) rotate(-29.2275)">
+			<title>Ενδιάμεσο βέλος.1005</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M336.71 481.89 L0 481.89 L164.28 481.89" class="st16"/>
+		</g>
+		<g id="group1235-356" transform="translate(353.745,-326.14)" v:mID="1235" v:groupContext="group" v:layerMember="2">
+			<title>Φύλλο.1235</title>
+			<g id="shape1226-357" v:mID="1226" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1228-359" v:mID="1228" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1229-361" v:mID="1229" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1230-363" v:mID="1230" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1231-365" v:mID="1231" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1232-367" v:mID="1232" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1233-369" v:mID="1233" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1234-371" v:mID="1234" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="group1236-373" transform="translate(382.53,-326.14)" v:mID="1236" v:groupContext="group" v:layerMember="2">
+			<title>Φύλλο.1236</title>
+			<g id="shape1237-374" v:mID="1237" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1238-376" v:mID="1238" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1239-378" v:mID="1239" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1240-380" v:mID="1240" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1241-382" v:mID="1241" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1242-384" v:mID="1242" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1243-386" v:mID="1243" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1244-388" v:mID="1244" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="group1245-390" transform="translate(439.81,-326.14)" v:mID="1245" v:groupContext="group" v:layerMember="2">
+			<title>Φύλλο.1245</title>
+			<g id="shape1246-391" v:mID="1246" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1247-393" v:mID="1247" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1248-395" v:mID="1248" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1249-397" v:mID="1249" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1250-399" v:mID="1250" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1251-401" v:mID="1251" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1252-403" v:mID="1252" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1253-405" v:mID="1253" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="group1254-407" transform="translate(404.769,-326.14)" v:mID="1254" v:groupContext="group" v:layerMember="2">
+			<title>Φύλλο.1254</title>
+			<g id="shape1255-408" v:mID="1255" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1256-410" v:mID="1256" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1257-412" v:mID="1257" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1258-414" v:mID="1258" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+			</g>
+			<g id="shape1259-416" v:mID="1259" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1260-418" v:mID="1260" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+			</g>
+			<g id="shape1261-420" v:mID="1261" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1262-422" v:mID="1262" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1264-424" v:mID="1264" v:groupContext="shape" v:layerMember="2" transform="translate(454.942,-329.789)">
+			<title>Έλλειψη.1226</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1265-426" v:mID="1265" v:groupContext="shape" v:layerMember="2" transform="translate(418.942,-329.789)">
+			<title>Έλλειψη.1228</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1266-428" v:mID="1266" v:groupContext="shape" v:layerMember="2"
+				transform="translate(306.7,-311.28) rotate(-15)">
+			<title>Έλλειψη.1229</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1267-430" v:mID="1267" v:groupContext="shape" v:layerMember="2"
+				transform="translate(41.4093,-186.874) rotate(-45)">
+			<title>Έλλειψη.1230</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1268-432" v:mID="1268" v:groupContext="shape" v:layerMember="2"
+				transform="translate(128.767,-263.933) rotate(-30)">
+			<title>Έλλειψη.1231</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1269-434" v:mID="1269" v:groupContext="shape" v:layerMember="2"
+				transform="translate(561.121,-313.486) rotate(15)">
+			<title>Έλλειψη.1232</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1270-436" v:mID="1270" v:groupContext="shape" v:layerMember="2"
+				transform="translate(558.854,-310.472) rotate(15)">
+			<title>Έλλειψη.1233</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1271-438" v:mID="1271" v:groupContext="shape" v:layerMember="2" transform="translate(396.832,-329.789)">
+			<title>Έλλειψη.1234</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1274-440" v:mID="1274" v:groupContext="shape" v:layerMember="2" transform="translate(350.344,-328.939)">
+			<title>Έλλειψη.1274</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1276-442" v:mID="1276" v:groupContext="shape" v:layerMember="2"
+				transform="translate(9.74545,-182.622) rotate(-45)">
+			<title>Έλλειψη.1276</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1278-444" v:mID="1278" v:groupContext="shape" v:layerMember="2"
+				transform="translate(584.643,-260.531) rotate(30)">
+			<title>Έλλειψη.1278</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1279-446" v:mID="1279" v:groupContext="shape" v:layerMember="2"
+				transform="translate(585.21,-264.181) rotate(30)">
+			<title>Έλλειψη.1279</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1017-448" v:mID="1017" v:groupContext="shape" v:layerMember="0" transform="translate(353.745,-326.104)">
+			<title>Ενδιάμεσο βέλος.1017</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M113.39 481.89 L0 481.89 L52.61 481.89" class="st16"/>
+		</g>
+		<g id="group1290-453" transform="translate(709.781,-260.911) rotate(30)" v:mID="1290" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1290</title>
+			<g id="group1280-454" v:mID="1280" v:groupContext="group" v:layerMember="2">
+				<title>Φύλλο.1280</title>
+				<g id="shape1281-455" v:mID="1281" v:groupContext="shape" v:layerMember="2"
+						transform="translate(15.0236,5.68434E-14)">
+					<title>Έλλειψη.1226</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1282-457" v:mID="1282" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+					<title>Έλλειψη.1228</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1283-459" v:mID="1283" v:groupContext="shape" v:layerMember="2">
+					<title>Έλλειψη.1229</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1284-461" v:mID="1284" v:groupContext="shape" v:layerMember="2"
+						transform="translate(-328.409,141.981) rotate(-45)">
+					<title>Έλλειψη.1230</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1285-463" v:mID="1285" v:groupContext="shape" v:layerMember="2"
+						transform="translate(-220.194,63.0575) rotate(-30)">
+					<title>Έλλειψη.1231</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1286-465" v:mID="1286" v:groupContext="shape" v:layerMember="2"
+						transform="translate(5.66929,5.68434E-14)">
+					<title>Έλλειψη.1232</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1287-467" v:mID="1287" v:groupContext="shape" v:layerMember="2"
+						transform="translate(247.623,59.656) rotate(30)">
+					<title>Έλλειψη.1233</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 0 480.19 Z" class="st13"/>
+				</g>
+				<g id="shape1288-469" v:mID="1288" v:groupContext="shape" v:layerMember="2"
+						transform="translate(22.2185,5.68434E-14)">
+					<title>Έλλειψη.1234</title>
+					<v:userDefs>
+						<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+					</v:userDefs>
+					<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+				</g>
+			</g>
+			<g id="shape1289-471" v:mID="1289" v:groupContext="shape" v:layerMember="2" transform="translate(15.1319,-3.64928)">
+				<title>Έλλειψη.1289</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="group1291-473" transform="translate(734.313,-246.738) rotate(30)" v:mID="1291" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1291</title>
+			<g id="shape1292-474" v:mID="1292" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1293-476" v:mID="1293" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1294-478" v:mID="1294" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1295-480" v:mID="1295" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1296-482" v:mID="1296" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1297-484" v:mID="1297" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1298-486" v:mID="1298" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1299-488" v:mID="1299" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1300-490" v:mID="1300" v:groupContext="shape" v:layerMember="2"
+				transform="translate(749.242,-242.332) rotate(30)">
+			<title>Έλλειψη.1300</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1301-492" transform="translate(756.99,-234.719) rotate(30)" v:mID="1301" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1301</title>
+			<g id="shape1302-493" v:mID="1302" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1303-495" v:mID="1303" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1304-497" v:mID="1304" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1305-499" v:mID="1305" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1306-501" v:mID="1306" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1307-503" v:mID="1307" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1308-505" v:mID="1308" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1309-507" v:mID="1309" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1310-509" v:mID="1310" v:groupContext="shape" v:layerMember="2"
+				transform="translate(771.919,-230.313) rotate(30)">
+			<title>Έλλειψη.1310</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1311-511" transform="translate(781.202,-221.226) rotate(30)" v:mID="1311" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1311</title>
+			<g id="shape1312-512" v:mID="1312" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1313-514" v:mID="1313" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1314-516" v:mID="1314" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1315-518" v:mID="1315" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1316-520" v:mID="1316" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1317-522" v:mID="1317" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1318-524" v:mID="1318" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1319-526" v:mID="1319" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1320-528" v:mID="1320" v:groupContext="shape" v:layerMember="2"
+				transform="translate(796.131,-216.82) rotate(30)">
+			<title>Έλλειψη.1320</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1321-530" transform="translate(806.714,-207.053) rotate(30)" v:mID="1321" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1321</title>
+			<g id="shape1322-531" v:mID="1322" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1323-533" v:mID="1323" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1324-535" v:mID="1324" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1325-537" v:mID="1325" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1326-539" v:mID="1326" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1327-541" v:mID="1327" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1328-543" v:mID="1328" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1329-545" v:mID="1329" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1330-547" v:mID="1330" v:groupContext="shape" v:layerMember="2"
+				transform="translate(821.643,-202.647) rotate(30)">
+			<title>Έλλειψη.1330</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1331-549" transform="translate(830.808,-193.616) rotate(30)" v:mID="1331" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1331</title>
+			<g id="shape1332-550" v:mID="1332" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1333-552" v:mID="1333" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1334-554" v:mID="1334" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1335-556" v:mID="1335" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1336-558" v:mID="1336" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1337-560" v:mID="1337" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1338-562" v:mID="1338" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1339-564" v:mID="1339" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1340-566" v:mID="1340" v:groupContext="shape" v:layerMember="2"
+				transform="translate(845.738,-189.211) rotate(30)">
+			<title>Έλλειψη.1340</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1341-568" transform="translate(854.903,-180.124) rotate(30)" v:mID="1341" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1341</title>
+			<g id="shape1342-569" v:mID="1342" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1343-571" v:mID="1343" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1344-573" v:mID="1344" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1345-575" v:mID="1345" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1346-577" v:mID="1346" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1347-579" v:mID="1347" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1348-581" v:mID="1348" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1349-583" v:mID="1349" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1350-585" v:mID="1350" v:groupContext="shape" v:layerMember="2"
+				transform="translate(869.832,-175.718) rotate(30)">
+			<title>Έλλειψη.1350</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1351-587" transform="translate(878.997,-167.027) rotate(30)" v:mID="1351" v:groupContext="group"
+				v:layerMember="2">
+			<title>Φύλλο.1351</title>
+			<g id="shape1352-588" v:mID="1352" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1353-590" v:mID="1353" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1354-592" v:mID="1354" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1355-594" v:mID="1355" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1356-596" v:mID="1356" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1357-598" v:mID="1357" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1358-600" v:mID="1358" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st13"/>
+			</g>
+			<g id="shape1359-602" v:mID="1359" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+			</g>
+		</g>
+		<g id="shape1360-604" v:mID="1360" v:groupContext="shape" v:layerMember="2"
+				transform="translate(893.927,-162.622) rotate(30)">
+			<title>Έλλειψη.1360</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1362-606" v:mID="1362" v:groupContext="shape" v:layerMember="2"
+				transform="translate(877.929,-171.168) rotate(30)">
+			<title>Έλλειψη.1362</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1363-608" v:mID="1363" v:groupContext="shape" v:layerMember="2"
+				transform="translate(906.803,-154.516) rotate(30)">
+			<title>Έλλειψη.1363</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1364-610" v:mID="1364" v:groupContext="shape" v:layerMember="2"
+				transform="translate(903.422,-153.195) rotate(30)">
+			<title>Έλλειψη.1364</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1365-612" v:mID="1365" v:groupContext="shape" v:layerMember="2"
+				transform="translate(548.021,-194.44) rotate(-15)">
+			<title>Έλλειψη.1365</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1366-614" v:mID="1366" v:groupContext="shape" v:layerMember="2" transform="translate(676.044,-209.6)">
+			<title>Έλλειψη.1366</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1367-616" v:mID="1367" v:groupContext="shape" v:layerMember="2"
+				transform="translate(908.331,-150.36) rotate(30)">
+			<title>Έλλειψη.1367</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1368-618" v:mID="1368" v:groupContext="shape" v:layerMember="2"
+				transform="translate(1088.04,22.2803) rotate(60)">
+			<title>Έλλειψη.1368</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1369-620" v:mID="1369" v:groupContext="shape" v:layerMember="2"
+				transform="translate(902.024,-157.35) rotate(30)">
+			<title>Έλλειψη.1369</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1370-622" v:mID="1370" v:groupContext="shape" v:layerMember="2"
+				transform="translate(915.73,-151.326) rotate(30)">
+			<title>Έλλειψη.1370</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1373-624" v:mID="1373" v:groupContext="shape" v:layerMember="2"
+				transform="translate(617.012,-298.497) rotate(15)">
+			<title>Έλλειψη.1373</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1374-626" v:mID="1374" v:groupContext="shape" v:layerMember="2"
+				transform="translate(588.665,-314.088) rotate(15)">
+			<title>Έλλειψη.1374</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1375-628" v:mID="1375" v:groupContext="shape" v:layerMember="2"
+				transform="translate(225.257,-130.946) rotate(-45)">
+			<title>Έλλειψη.1375</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1377-630" v:mID="1377" v:groupContext="shape" v:layerMember="2" transform="translate(468.548,-327.522)">
+			<title>Έλλειψη.1377</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1378-632" v:mID="1378" v:groupContext="shape" v:layerMember="2"
+				transform="translate(853.835,-184.279) rotate(30)">
+			<title>Έλλειψη.1378</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1380-634" v:mID="1380" v:groupContext="shape" v:layerMember="2" transform="translate(589.588,-260.624)">
+			<title>Έλλειψη.1380</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="group1381-636" transform="translate(685.257,-208.502)" v:mID="1381" v:groupContext="group" v:layerMember="2">
+			<title>Φύλλο.1381</title>
+			<g id="shape1382-637" v:mID="1382" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1383-639" v:mID="1383" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1384-641" v:mID="1384" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1385-643" v:mID="1385" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1386-645" v:mID="1386" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1387-647" v:mID="1387" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1388-649" v:mID="1388" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1389-651" v:mID="1389" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+		</g>
+		<g id="group1390-653" transform="translate(714.042,-208.502)" v:mID="1390" v:groupContext="group">
+			<title>Φύλλο.1390</title>
+			<g id="shape1391-654" v:mID="1391" v:groupContext="shape" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1392-656" v:mID="1392" v:groupContext="shape" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1393-658" v:mID="1393" v:groupContext="shape">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1394-660" v:mID="1394" v:groupContext="shape" transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1395-662" v:mID="1395" v:groupContext="shape" transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1396-664" v:mID="1396" v:groupContext="shape" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1397-666" v:mID="1397" v:groupContext="shape" transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1398-668" v:mID="1398" v:groupContext="shape" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+		</g>
+		<g id="group1399-670" transform="translate(771.322,-208.502)" v:mID="1399" v:groupContext="group">
+			<title>Φύλλο.1399</title>
+			<g id="shape1400-671" v:mID="1400" v:groupContext="shape" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1401-673" v:mID="1401" v:groupContext="shape" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1402-675" v:mID="1402" v:groupContext="shape">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1403-677" v:mID="1403" v:groupContext="shape" transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1404-679" v:mID="1404" v:groupContext="shape" transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1405-681" v:mID="1405" v:groupContext="shape" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1406-683" v:mID="1406" v:groupContext="shape" transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1407-685" v:mID="1407" v:groupContext="shape" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+		</g>
+		<g id="group1408-687" transform="translate(736.28,-208.502)" v:mID="1408" v:groupContext="group" v:layerMember="2">
+			<title>Φύλλο.1408</title>
+			<g id="shape1409-688" v:mID="1409" v:groupContext="shape" v:layerMember="2" transform="translate(15.0236,5.68434E-14)">
+				<title>Έλλειψη.1226</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1410-690" v:mID="1410" v:groupContext="shape" v:layerMember="2" transform="translate(2.26773,-2.83465)">
+				<title>Έλλειψη.1228</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1411-692" v:mID="1411" v:groupContext="shape" v:layerMember="2">
+				<title>Έλλειψη.1229</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1412-694" v:mID="1412" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-328.409,141.981) rotate(-45)">
+				<title>Έλλειψη.1230</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1413-696" v:mID="1413" v:groupContext="shape" v:layerMember="2"
+					transform="translate(-220.194,63.0575) rotate(-30)">
+				<title>Έλλειψη.1231</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1414-698" v:mID="1414" v:groupContext="shape" v:layerMember="2" transform="translate(5.66929,5.68434E-14)">
+				<title>Έλλειψη.1232</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1415-700" v:mID="1415" v:groupContext="shape" v:layerMember="2"
+					transform="translate(247.623,59.656) rotate(30)">
+				<title>Έλλειψη.1233</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 1 1 5.1 480.19 A2.55119 1.70079 0 1 1 -0 480.19 Z" class="st18"/>
+			</g>
+			<g id="shape1416-702" v:mID="1416" v:groupContext="shape" v:layerMember="2" transform="translate(22.2185,5.68434E-14)">
+				<title>Έλλειψη.1234</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+			</g>
+		</g>
+		<g id="shape1417-704" v:mID="1417" v:groupContext="shape" v:layerMember="2" transform="translate(786.454,-212.151)">
+			<title>Έλλειψη.1417</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1418-706" v:mID="1418" v:groupContext="shape" v:layerMember="2" transform="translate(750.454,-212.151)">
+			<title>Έλλειψη.1418</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1419-708" v:mID="1419" v:groupContext="shape" v:layerMember="2"
+				transform="translate(638.212,-193.642) rotate(-15)">
+			<title>Έλλειψη.1419</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1420-710" v:mID="1420" v:groupContext="shape" v:layerMember="2"
+				transform="translate(372.921,-69.2361) rotate(-45)">
+			<title>Έλλειψη.1420</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1421-712" v:mID="1421" v:groupContext="shape" v:layerMember="2"
+				transform="translate(460.279,-146.295) rotate(-30)">
+			<title>Έλλειψη.1421</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1422-714" v:mID="1422" v:groupContext="shape" v:layerMember="2"
+				transform="translate(892.633,-195.848) rotate(15)">
+			<title>Έλλειψη.1422</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1423-716" v:mID="1423" v:groupContext="shape" v:layerMember="2"
+				transform="translate(890.365,-192.834) rotate(15)">
+			<title>Έλλειψη.1423</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1424-718" v:mID="1424" v:groupContext="shape" v:layerMember="2" transform="translate(728.343,-212.151)">
+			<title>Έλλειψη.1424</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1425-720" v:mID="1425" v:groupContext="shape" v:layerMember="2"
+				transform="translate(341.966,-66.685) rotate(-45)">
+			<title>Έλλειψη.1425</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1430-722" v:mID="1430" v:groupContext="shape" v:layerMember="2"
+				transform="translate(920.177,-196.45) rotate(15)">
+			<title>Έλλειψη.1430</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1431-724" v:mID="1431" v:groupContext="shape" v:layerMember="2" transform="translate(800.06,-209.884)">
+			<title>Έλλειψη.1431</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1432-726" v:mID="1432" v:groupContext="shape" v:layerMember="2"
+				transform="translate(556.233,-195.766) rotate(-15)">
+			<title>Έλλειψη.1432</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1433-728" v:mID="1433" v:groupContext="shape" v:layerMember="2"
+				transform="translate(469.866,-66.9684) rotate(-45)">
+			<title>Έλλειψη.1433</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1434-730" v:mID="1434" v:groupContext="shape" v:layerMember="2"
+				transform="translate(465.982,-69.7034) rotate(-45)">
+			<title>Έλλειψη.1434</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1435-732" v:mID="1435" v:groupContext="shape" v:layerMember="2" transform="translate(804.454,-208.183)">
+			<title>Έλλειψη.1435</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st18"/>
+		</g>
+		<g id="shape1436-734" v:mID="1436" v:groupContext="shape" v:layerMember="2" transform="translate(22.5167,-161.695)">
+			<title>Έλλειψη.1436</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1437-736" v:mID="1437" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-220.921,-101.188) rotate(-30)">
+			<title>Έλλειψη.1437</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1438-738" v:mID="1438" v:groupContext="shape" v:layerMember="2" transform="translate(9.76084,-164.529)">
+			<title>Έλλειψη.1438</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1439-740" v:mID="1439" v:groupContext="shape" v:layerMember="2" transform="translate(7.49311,-161.695)">
+			<title>Έλλειψη.1439</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1440-742" v:mID="1440" v:groupContext="shape" v:layerMember="2" transform="translate(22.5167,-164.813)">
+			<title>Έλλειψη.1440</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1441-744" v:mID="1441" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-320.916,-19.714) rotate(-45)">
+			<title>Έλλειψη.1441</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1442-746" v:mID="1442" v:groupContext="shape" v:layerMember="2"
+				transform="translate(-212.701,-98.6373) rotate(-30)">
+			<title>Έλλειψη.1442</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1443-748" v:mID="1443" v:groupContext="shape" v:layerMember="2" transform="translate(13.1624,-161.695)">
+			<title>Έλλειψη.1443</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="shape1444-750" v:mID="1444" v:groupContext="shape" v:layerMember="2"
+				transform="translate(255.116,-102.039) rotate(30)">
+			<title>Έλλειψη.1444</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1445-752" v:mID="1445" v:groupContext="shape" v:layerMember="2"
+				transform="translate(498.184,435.541) rotate(105)">
+			<title>Έλλειψη.1445</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1016-754" v:mID="1016" v:groupContext="shape" v:layerMember="0" transform="translate(1.41732,-161.695)">
+			<title>Ενδιάμεσο βέλος.1016</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M58.48 481.89 L0 481.89 L25.16 481.89" class="st16"/>
+		</g>
+		<g id="shape1015-759" v:mID="1015" v:groupContext="shape" v:layerMember="0"
+				transform="translate(701.341,-265.36) rotate(29.0796)">
+			<title>Ενδιάμεσο βέλος.1015</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M243.26 481.89 L0 481.89 L117.55 481.89" class="st16"/>
+		</g>
+		<g id="shape1018-764" v:mID="1018" v:groupContext="shape" v:layerMember="0" transform="translate(679.726,-207.875)">
+			<title>Ενδιάμεσο βέλος.1018</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M103.47 481.89 L0 481.89 L47.65 481.89" class="st16"/>
+		</g>
+		<g id="shape1020-769" v:mID="1020" v:groupContext="shape" v:layerMember="0" transform="translate(783.194,-207.875)">
+			<title>Ενδιάμεσο βέλος.1020</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M30.19 481.89 L0 481.89 L11.01 481.89" class="st16"/>
+		</g>
+		<g id="group1446-774" transform="translate(111.631,-368.504)" v:mID="1446" v:groupContext="group">
+			<v:userDefs>
+				<v:ud v:nameU="SOLSH" v:prompt="" v:val="VT15({EFB4EACD-BEFB-4ECD-A226-1282E88A7BE7}):41"/>
+				<v:ud v:nameU="visShapeType" v:prompt="" v:val="VT0(3):26"/>
+				<v:ud v:nameU="visCalShapeType" v:prompt="" v:val="VT0(6):26"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<title>Λιακάδα.1446</title>
+			<g id="shape1447-775" v:mID="1447" v:groupContext="shape" transform="translate(0.664294,-0.667588)">
+				<title>Φύλλο.1447</title>
+				<path d="M87.55 431.4 L112.06 425.87 A1043.92 1043.92 0 0 1 90.49 418.65 L108.81 407.06 A929.442 929.442 0 0 1 82.22
+							 407.5 L95.64 386.25 L74.59 399.54 L80.05 375.25 L64.57 394.97 A912.606 912.606 0 0 1 56.02 369.84 L51.26
+							 390.92 A1025.15 1025.15 0 0 1 37.21 373.09 L40.2 397.81 A856.628 856.628 0 0 1 16.4 386.25 A2025.09
+							 2025.09 0 0 1 24.69 404.08 A1036.07 1036.07 0 0 1 5.4 401.85 A1722.37 1722.37 0 0 1 23.69 420.51 L0
+							 425.87 L24.29 431.35 L3.25 444.68 L27.67 441.73 A796.265 796.265 0 0 1 16.4 465.48 L34.33 454.17 A889.655
+							 889.655 0 0 1 32 476.48 L47.22 457.09 A828.533 828.533 0 0 1 56.02 481.89 A1051.44 1051.44 0 0 1 62.38
+							 463.19 A971.973 971.973 0 0 1 74.83 478.64 A878.676 878.676 0 0 1 74.56 452.17 L95.65 465.48 A1012.18
+							 1012.18 0 0 1 85.51 445.14 L106.65 449.88 A904.341 904.341 0 0 1 87.55 431.4 Z" class="st19"/>
+			</g>
+			<g id="shape11-777" v:mID="11" v:groupContext="shape">
+				<title>Φύλλο.11</title>
+				<rect v:rectContext="foreign" x="0" y="368.504" width="113.386" height="113.386" class="st20"/>
+				<switch>
+					<foreignObject x="-1.9679" y="366.536" width="117.322" height="117.322"
+							requiredExtensions="http://schemas.microsoft.com/visio/2003/SVGExtensions/">
+						<v:foreignData v:orgSize="25288" clip="rect(1.9679 1.9679 1.9679 1.9679)" v:data="data:metafile;base64,e
+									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
+									ggdv5zjtZXepyPVp2Oo3bKt9P7XHubbqD4d6Xw6Eo/eV/il/Y7T+PjdJf6tgVuZHaFjyu4I/bt/a9Be3qtZOG8r8lzxh
+									jVmLiwUr0L5XvhQ/Cx+cuV/F0A1XGCO+Jl++jffxXnXTORndXmPfYj8NwT2hT4f3GSfjyHZXSHY76b538WpvO9hVLe4/
+									aXrCu0vfftWz968ectev37LXr16y16+fMNevHjD/vrrDfvzz9fs+fPX7Nmz1+zp09fsyZNX7PHjV+zRo1fs4cOX7MGDl
+									+z+/Rfs7t0X7M6dF+z27b/YrVt/sXv3XrCbN/9iN278yf744092/fqf7OrV5+zKlefs8mWyZ+zSpWfs4sVn7MKFp+z8+
+									afs3Lmn7OzZJ+zatefszJkn7PTpJ+zUKbLH7OTJx+zEicfs+PHH7NixR+zo0UfsyJFH7PDhh+zQoYfs4EGyB+zAgQds/
+									/4HbN++B2zv3vtsz577bPfu++z33++x3367x3btusd+/fUu++WXu2znzrvs55/vsB077rDt2++wbdtus61bb7OffrrNt
+									my5xX788Rb74Ydb7LvvbrJvv73JvvnmJvv66xts8+YbbNOmP9jGjX+wr776g33xxXW2YcN19vnn19n69dfYunXX2Nq11
+									9iaNVfZ6tVX2Zdf/sFWrboKu8JWrrzCVqy4wj799DL77LOr7JNPLrOPP77MPvroElu+/BL74AOyi2zp0otsyZKLbPHiC
+									2zRogts4cILbMGC82z+/PNs3rxzbM6cc2z27HPs++9v4efzbO7cc2zWrLNs5syzbMaMs2z69DNs2rQzbOrUM2zy5NNs0
+									qTTbOJEslNs/PhTbOzYk+zDDy+xceNOsjFjTrK8vBMsN/cEGzXqBFu27CKbMOEUXh9nOTnH2YgRx9jw4cfYlCmn2bBhx
+									9iQIUfZ4MFH2aBBR1hm5mE2YMBhNnr0CTZy5HE2cOARlpFxiPXte4j16XOI9e9/mKWlHWQpKQdYaupB1qvXfpaUtJ8NH
+									XqUZWUdYf36HWLp6QdZ794H8Pt9LDFxL8vOPs6Sk/ezbt32sc6d97CEhD1MbVaRls5cvOr5BYZI4ZGt28Z37TmhT/8hI
+									0aPXTVj/oJln61es5bu0cwq8Hqe9fwCQqQWka3j4rsmTeiTNWTaqLGTl3/08Sefrli5kuqVrVC5Gq/XMCBE1yKyVVyHL
+									rRYNnj4xDHzps6as2jZBx9+KOpZVrOv7uKRX69zj15pAwcNzxkzfsqM+YsXLVm6lMbPMuaWVe0cnT28fRsH65pnxnRq3
+									71bXmrfAUNHjJo7b+rM+XMWLFxE/dG0fCUbW/dates2aBQU1iwiOrZdx8SeE9KzBg8fmTtu8tSZs2bPmcPrlbOoYu3g5
+									Fqnvn9gKDUYDuLCGQOGTps4BhWnz5g5k+ppZGHkhmS26tQ+gYD9Bg0bMXHM2EmTp0ydSvVIGN4QOBikbRYRFds2vkuPv
+									NQ+WbQqNnrM2HHjx1M9NKRSVTjoVseHLowWA9g1qXda36xBQ4dn8zUjqscdtHKoiYg0DAgmIDzs3q0nKvYbMFgsAvF65
+									CAu7Fy7rk+jJgBmxrRpG98ZFVP7DMwaRH9KOozXowvbWLs7uQpg03BcuV08LTXSakq//gMGDOD1VJpy1GIO9A8M0TWPi
+									KKK3RN7JPdOSUvv0zcjQ9RTl+UtcYI0vrRC06IlKtKqaLckviSRmirqoSUciCbXbxgQBBdRsU1c+/juXRJp+SI5Wa5HQ
+									BtrNNmjro8fX12MiIyJBTI+oXOXrondusn1VKbUZDu6srcPXxKh6fpWsXFt29NCQEKCUk9dhi80O9Zy9aT1StqF0qIl1
+									aQ58nbt2in1VLShwoa76FWvgZ9YswhvGRlFf0Ya26aNoR5dmW9Nc3bzohXFwOBQndS8RUTLyEiaxM6vx7cmVLV1qOHs6
+									uktlkFQs2nzFi1oTjq/nkpekcKlXT3E8kOT/G15RvVQ0dyiMp9Fp0U8PjtPO/hCQsPCwozroS3mFamiY01nIMUWwsZis
+									2OBeuLSNlZ2DkC6enjVpfnXhnz6tWA9XtGySjVre/caqFmbT6jWq+/j41Oonoomzi2AtKWazqhKW05RCtdTqU3hJM3y0
+									U7iGjQzSdOHbkXqqfiuPQuqaS3/GXBNJyenovU4kmpWtqlmZU1bnun7R4qrBy+pZkULvkGaz6lZF1+PapY1Ky/+Fplv+
+									n5XPVxdo/zhMpV31+NVaY86lXIl1uPNF3v531tPLsXck3vI9+UlzRNR3iYb3ffl/+1MwZ892VqjO5u8sOJfF19KelYwM
+									fLLQp77YvL79Pr/AbO7Huk="/>
+					</foreignObject>
+					<svg viewBox="0 0 89.04 89.04" clip="rect(1.9679 1.9679 1.9679 1.9679)" height="117.322" overflow="hidden"
+							preserveAspectRatio="none" width="117.322" x="-1.9679" y="366.536">
+						<!-- GetDC -->
+						<!-- Released DC -->
+						<defs>
+							<path id="mfid41"
+									d="M82.942,62.751 C82.942,62.751 63.857,44.826 63.766,43.425 L84.583,30.248 C84.583,30.248 58.358,31.064 57.349,30.16 L62.753,6.105 L47.576,25.451 C46.201,25.217 30.245,4.471 30.245,4.471 L33.175,28.708 C31.949,29.561 6.102,26.296 6.102,26.296 C6.102,26.296 24.817,45.097 24.866,45.881 L4.469,58.802 L28.397,55.908 C29.321,57.218 26.291,82.941 26.291,82.941 L41.214,63.925 C42.724,64.168 58.797,84.577 58.797,84.577 C58.797,84.577 58.137,58.495 59.083,57.395 L82.942,62.751 Z"/>
+						</defs>
+						<mask id="mfid42">
+							<use xlink:href="#mfid41" fill-rule="evenodd" fill="white" stroke="none"/>
+						</mask>
+						<mask id="mfid43" fill="white" stroke="none">
+							<g>
+								<g mask="url(#mfid42)">
+									<rect width="89.04" height="89.04" id="mfid44"/>
+								</g>
+							</g>
+						</mask>
+						<defs>
+							<path id="mfid45"
+									d="M1.1992,0.84485 C1.1992,1.5129 0.65766,2.0544 -0.010417,2.0544 C-0.67849,2.0544 -1.2201,1.5129 -1.2201,0.84485 C-1.2201,0.17685 -0.67849,-0.36468 -0.010417,-0.36468 C0.65766,-0.36468 1.1992,0.17685 1.1992,0.84485 Z"/>
+						</defs>
+						<radialGradient id="mfid46">
+							<stop offset="0" stop-color="#f9cd1a"/>
+							<stop offset="0.70711" stop-color="#ffffff"/>
+							<stop offset="1" stop-color="#ffffff"/>
+						</radialGradient>
+						<g mask="url(#mfid43)">
+							<g text-rendering="geometricPrecision">
+								<g transform="matrix(96, 0, 0, -96, 4.469, 84.577)">
+									<g fill="white">
+										<mask id="mfid47" x="-0.010417" y="-0.010417" width="0.85535" height="0.85527"
+												maskUnits="userSpaceOnUse">
+											<rect x="-0.010417" y="-0.010417" width="0.85535" height="0.85527" stroke="none"/>
+										</mask>
+										<use xlink:href="#mfid45" stroke="none" mask="url(#mfid47)" fill="url(#mfid46)"/>
+									</g>
+								</g>
+							</g>
+						</g>
+						<!-- GetDC -->
+						<!-- Released DC -->
+						<defs>
+							<path id="mfid48"
+									d="M74.594,74.59 C74.594,74.59 62.634,51.299 63.019,49.947 L87.051,44.525 C87.051,44.525 62.075,36.489 61.428,35.298 L74.594,14.453 L53.801,27.582 C52.586,26.899 44.521,2 44.521,2 L39.143,25.814 C37.703,26.207 14.451,14.454 14.451,14.454 C14.451,14.454 25.768,38.446 25.552,39.201 L2,44.525 L25.511,49.833 C25.941,51.377 14.45,74.59 14.45,74.59 L34.891,61.688 C36.231,62.424 44.52,87.045 44.52,87.045 C44.52,87.045 52.654,62.254 53.915,61.535 L74.594,74.59 Z"/>
+						</defs>
+						<mask id="mfid49">
+							<use xlink:href="#mfid48" fill-rule="evenodd" fill="white" stroke="none"/>
+						</mask>
+						<mask id="mfid50" fill="white" stroke="none">
+							<g>
+								<g mask="url(#mfid49)">
+									<use xlink:href="#mfid44"/>
+								</g>
+							</g>
+						</mask>
+						<defs>
+							<path id="mfid51"
+									d="M1.0842,0.44294 C1.0842,0.79704 0.79709,1.0841 0.44297,1.0841 C0.088854,1.0841 -0.19822,0.79704 -0.19822,0.44294 C-0.19822,0.088847 0.088854,-0.1982 0.44297,-0.1982 C0.79709,-0.1982 1.0842,0.088847 1.0842,0.44294 Z"/>
+						</defs>
+						<radialGradient id="mfid52">
+							<stop offset="0" stop-color="#ed3624"/>
+							<stop offset="0.70711" stop-color="#f9cd1a"/>
+							<stop offset="1" stop-color="#f9cd1a"/>
+						</radialGradient>
+						<g mask="url(#mfid50)">
+							<g text-rendering="geometricPrecision">
+								<g transform="matrix(96, 0, 0, -96, 2, 87.045)">
+									<g fill="white">
+										<mask id="mfid53" x="-0.010417" y="-0.010417" width="0.90678" height="0.90672"
+												maskUnits="userSpaceOnUse">
+											<rect x="-0.010417" y="-0.010417" width="0.90678" height="0.90672" stroke="none"/>
+										</mask>
+										<use xlink:href="#mfid51" stroke="none" mask="url(#mfid53)" fill="url(#mfid52)"/>
+										<defs>
+											<path id="mfid54"
+													d="M68.446,48.723 L87.05,44.526 C87.05,44.526 78.026,41.622 70.684,39.047 L84.583,30.249 C84.583,30.249 72.484,30.625 64.406,30.584 L74.593,14.455 L58.611,24.545 L62.754,6.106 L51.011,21.073 C48.243,13.49 44.521,2 44.521,2 L40.909,17.997 C36.01,11.965 30.245,4.471 30.245,4.471 L32.513,23.233 C25.179,19.878 14.45,14.455 14.45,14.455 C14.45,14.455 17.743,21.437 20.743,27.988 C13.622,27.246 6.101,26.297 6.101,26.297 C6.101,26.297 14.423,34.658 19.983,40.461 L2,44.525 L20.435,48.687 L4.469,58.802 L23.002,56.561 C19.735,63.914 14.45,74.59 14.45,74.59 L28.053,66.004 C27.38,73.693 26.29,82.942 26.29,82.942 L37.843,68.221 C40.714,75.739 44.521,87.045 44.521,87.045 C44.521,87.045 46.94,79.674 49.344,72.854 C53.96,78.438 58.796,84.579 58.796,84.579 C58.796,84.579 58.491,72.554 58.593,64.489 L74.594,74.59 C74.594,74.59 70.267,66.162 66.902,59.152 L82.943,62.752 C82.942,62.751 74.124,54.468 68.446,48.723 Z"/>
+										</defs>
+									</g>
+								</g>
+							</g>
+						</g>
+						<g>
+							<g text-rendering="geometricPrecision">
+								<g fill="white" stroke-width="1" stroke="#5297d4" stroke-linecap="round" stroke-linejoin="round">
+									<use xlink:href="#mfid54" fill="none"/>
+								</g>
+							</g>
+						</g>
+						<!-- GetDC -->
+						<!-- Released DC -->
+						<defs>
+							<path id="mfid55"
+									d="M27.043,44.854 C27.043,54.296 34.698,61.949 44.141,61.949 C53.579,61.949 61.235,54.297 61.235,44.854 C61.235,35.409 53.58,27.756 44.141,27.756 C34.698,27.757 27.043,35.409 27.043,44.854 Z"/>
+						</defs>
+						<mask id="mfid56">
+							<use xlink:href="#mfid55" fill-rule="evenodd" fill="white" stroke="none"/>
+						</mask>
+						<mask id="mfid57" fill="white" stroke="none">
+							<g>
+								<g mask="url(#mfid56)">
+									<use xlink:href="#mfid44"/>
+								</g>
+							</g>
+						</mask>
+						<defs>
+							<path id="mfid58"
+									d="M0.89974,-0.010417 C0.89974,0.28405 0.66104,0.52276 0.36658,0.52276 C0.072128,0.52276 -0.16658,0.28405 -0.16658,-0.010417 C-0.16658,-0.30488 0.072128,-0.54359 0.36658,-0.54359 C0.66104,-0.54359 0.89974,-0.30488 0.89974,-0.010417 Z"/>
+						</defs>
+						<radialGradient id="mfid59">
+							<stop offset="0" stop-color="#c95757"/>
+							<stop offset="0.70711" stop-color="#ffffff"/>
+							<stop offset="1" stop-color="#ffffff"/>
+						</radialGradient>
+						<g mask="url(#mfid57)">
+							<g text-rendering="geometricPrecision">
+								<g transform="matrix(96, 0, 0, -96, 27.043, 61.949)">
+									<g fill="white" stroke-width="1" stroke="#5297d4" stroke-linecap="round"
+											stroke-linejoin="round">
+										<mask id="mfid60" x="-0.010417" y="-0.010417" width="0.377" height="0.37701"
+												maskUnits="userSpaceOnUse">
+											<rect x="-0.010417" y="-0.010417" width="0.377" height="0.37701" stroke="none"/>
+										</mask>
+										<use xlink:href="#mfid58" stroke="none" mask="url(#mfid60)" fill="url(#mfid59)"/>
+									</g>
+								</g>
+							</g>
+						</g>
+					</svg>
+				</switch>
+				<rect v:rectContext="foreign" x="0" y="368.504" width="113.386" height="113.386" class="st20"/>
+			</g>
+		</g>
+		<g id="shape1462-780" v:mID="1462" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-272.217,85.0984) rotate(-41.6743)">
+			<title>Ενδιάμεσο βέλος.1462</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M422.36 481.89 L0 481.89 L207.1 481.89" class="st21"/>
+		</g>
+		<g id="shape1463-786" v:mID="1463" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-197.596,186.181) rotate(-57.7081)">
+			<title>Ενδιάμεσο βέλος.1463</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M330.53 481.89 L0 481.89 L161.18 481.89" class="st21"/>
+		</g>
+		<g id="shape1464-791" v:mID="1464" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-233.81,122.909) rotate(-48.2769)">
+			<title>Ενδιάμεσο βέλος.1464</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M374.36 481.89 L0 481.89 L183.1 481.89" class="st21"/>
+		</g>
+		<g id="shape1465-796" v:mID="1465" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-159.793,269.876) rotate(-68.6851)">
+			<title>Ενδιάμεσο βέλος.1465</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M301.45 481.89 L0 481.89 L146.64 481.89" class="st21"/>
+		</g>
+		<g id="shape1466-801" v:mID="1466" v:groupContext="shape" v:layerMember="1"
+				transform="translate(94.4451,632.014) rotate(-112.83)">
+			<title>Ενδιάμεσο βέλος.1466</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M304.7 481.89 L0 481.89 L148.27 481.89" class="st21"/>
+		</g>
+		<g id="shape1467-806" v:mID="1467" v:groupContext="shape" v:layerMember="1"
+				transform="translate(218.713,712.793) rotate(-123.754)">
+			<title>Ενδιάμεσο βέλος.1467</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M337.76 481.89 L0 481.89 L164.8 481.89" class="st21"/>
+		</g>
+		<g id="shape1468-811" v:mID="1468" v:groupContext="shape" v:layerMember="1"
+				transform="translate(345.561,769.933) rotate(-132.621)">
+			<title>Ενδιάμεσο βέλος.1468</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M379.71 481.89 L0 481.89 L185.78 481.89" class="st21"/>
+		</g>
+		<g id="shape1469-816" v:mID="1469" v:groupContext="shape" v:layerMember="1"
+				transform="translate(458.834,807.054) rotate(-138.954)">
+			<title>Ενδιάμεσο βέλος.1469</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M425.5 481.89 L0 481.89 L208.67 481.89" class="st21"/>
+		</g>
+		<g id="shape1470-821" v:mID="1470" v:groupContext="shape" transform="translate(-32.6486,-298.695)">
+			<title>Φύλλο.1470</title>
+			<rect x="0" y="461.89" width="152" height="20" class="st20"/>
+		</g>
+		<g id="shape1471-823" v:mID="1471" v:groupContext="shape" v:layerMember="2" transform="translate(3.96852,-164.409)">
+			<title>Έλλειψη.1471</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st13"/>
+		</g>
+		<g id="shape1472-825" v:mID="1472" v:groupContext="shape" v:layerMember="2" transform="translate(1.70079,-161.575)">
+			<title>Έλλειψη.1472</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st14"/>
+		</g>
+		<g id="shape1473-827" v:mID="1473" v:groupContext="shape" v:layerMember="2"
+				transform="translate(296.746,-103.053) rotate(30)">
+			<title>Έλλειψη.1473</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<path d="M0 480.19 A2.55119 1.70079 0 0 1 5.1 480.19 A2.55119 1.70079 0 0 1 0 480.19 Z" class="st15"/>
+		</g>
+		<g id="group1474-829" transform="translate(19.9343,-216.398)" v:mID="1474" v:groupContext="group">
+			<v:userDefs>
+				<v:ud v:nameU="Monoline" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvDisableCustomConnectionPoints" v:prompt="" v:val="VT0(1):5"/>
+			</v:userDefs>
+			<title>Κύκλος με βέλος.1474</title>
+			<g id="shape1475-830" v:mID="1475" v:groupContext="shape" transform="translate(0.149622,5.68434E-14)">
+				<title>Φύλλο.1475</title>
+				<v:userDefs>
+					<v:ud v:nameU="msvDisableCustomConnectionPoints" v:prompt="" v:val="VT0(1):5"/>
+				</v:userDefs>
+				<path d="M15.78 464.39 C15.42 464.39 15.13 464.68 15.13 465.04 C15.13 465.4 15.42 465.69 15.78 465.69 L18.45 465.69
+							 C18.47 465.69 18.5 465.69 18.52 465.69 C18.65 465.69 18.77 465.65 18.87 465.58 L18.92 465.55 L18.94
+							 465.53 L18.98 465.5 C19.11 465.38 19.18 465.21 19.18 465.04 L19.18 462.28 C19.18 461.93 18.89 461.63
+							 18.53 461.63 C18.17 461.63 17.88 461.93 17.88 462.28 L17.88 463.47 C13.79 459.98 7.64 460.47 4.15 464.57
+							 C4.14 464.58 4.12 464.6 4.11 464.62 C3.87 464.89 3.91 465.3 4.18 465.53 C4.46 465.77 4.87 465.73 5.1
+							 465.46 C8.08 461.9 13.37 461.42 16.95 464.38 L15.78 464.39 ZM12.75 480.44 C12.75 480.44 12.75 480.44
+							 12.75 480.44 ZM12.75 480.44 L15.14 481.8 C15.45 481.98 15.85 481.87 16.03 481.56 C16.21 481.25 16.1
+							 480.85 15.79 480.67 L14.78 480.1 C18.7 478.74 21.32 475.04 21.3 470.89 C21.3 469.73 21.1 468.58 20.69
+							 467.49 C20.57 467.16 20.19 466.99 19.86 467.11 C19.52 467.24 19.35 467.61 19.47 467.95 C21.1 472.32
+							 18.88 477.18 14.51 478.8 C14.47 478.82 14.44 478.83 14.41 478.84 L15 477.81 C15.18 477.49 15.07 477.1
+							 14.76 476.92 C14.45 476.74 14.05 476.84 13.87 477.16 L12.51 479.55 C12.33 479.86 12.44 480.26 12.75
+							 480.44 ZM10.16 479.22 C6.09 478.55 3.1 475.02 3.12 470.89 C3.12 470.38 3.17 469.87 3.27 469.37 L3.3
+							 469.37 L3.89 470.4 C4.07 470.71 4.47 470.82 4.78 470.64 C5.09 470.46 5.2 470.06 5.02 469.75 L3.64 467.36
+							 C3.55 467.21 3.41 467.11 3.25 467.06 C3.08 467.02 2.9 467.04 2.75 467.13 L0.35 468.51 C0.03 468.68 -0.09
+							 469.07 0.07 469.39 C0.24 469.71 0.63 469.83 0.95 469.66 C0.97 469.65 0.98 469.65 1 469.64 L1.99 469.06
+							 C1.88 469.66 1.82 470.28 1.82 470.89 C1.8 475.65 5.24 479.72 9.93 480.5 L10.04 480.5 C10.4 480.53 10.72
+							 480.26 10.75 479.9 C10.77 479.54 10.51 479.23 10.15 479.2 L10.16 479.22 Z" class="st23"/>
+			</g>
+			<g id="shape1476-832" v:mID="1476" v:groupContext="shape" transform="translate(0,-0.261612)">
+				<title>Φύλλο.1476</title>
+				<v:userDefs>
+					<v:ud v:nameU="msvDisableCustomConnectionPoints" v:prompt="" v:val="VT0(1):5"/>
+				</v:userDefs>
+			</g>
+		</g>
+		<g id="shape1457-834" v:mID="1457" v:groupContext="shape" transform="translate(327.811,-3.94677) scale(-1,1)">
+			<title>Παραλληλόγραμμο.1457</title>
+			<desc>Heliostat 4</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="39.189" cy="447.874" width="78.38" height="68.0315"/>
+			<path d="M0 481.89 L70.54 481.89 L78.38 413.86 L7.84 413.86 L0 481.89 Z" class="st24"/>
+			<text x="-69.85" y="452.07" transform="scale(-1,1)" class="st25" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Heliostat 4</text>		</g>
+		<g id="shape1455-837" v:mID="1455" v:groupContext="shape" transform="translate(164.249,-3.94677) scale(-1,1)">
+			<title>Παραλληλόγραμμο.1455</title>
+			<desc>Heliostat 2</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="39.189" cy="447.874" width="78.38" height="68.0315"/>
+			<path d="M0 481.89 L70.54 481.89 L78.38 413.86 L7.84 413.86 L0 481.89 Z" class="st24"/>
+			<text x="-69.85" y="452.07" transform="scale(-1,1)" class="st25" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Heliostat 2</text>		</g>
+		<g id="shape1448-840" v:mID="1448" v:groupContext="shape" transform="translate(85.8711,-3.94677) scale(-1,1)">
+			<title>Παραλληλόγραμμο.1448</title>
+			<desc>Heliostat 1</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="39.189" cy="447.874" width="78.38" height="68.0315"/>
+			<path d="M0 481.89 L70.54 481.89 L78.38 413.86 L7.84 413.86 L0 481.89 Z" class="st24"/>
+			<text x="-69.85" y="452.07" transform="scale(-1,1)" class="st25" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Heliostat 1</text>		</g>
+		<g id="shape1456-843" v:mID="1456" v:groupContext="shape" transform="translate(246.03,-3.94677) scale(-1,1)">
+			<title>Παραλληλόγραμμο.1456</title>
+			<desc>Heliostat 3</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="39.189" cy="447.874" width="78.38" height="68.0315"/>
+			<path d="M0 481.89 L70.54 481.89 L78.38 413.86 L7.84 413.86 L0 481.89 Z" class="st24"/>
+			<text x="-69.85" y="452.07" transform="scale(-1,1)" class="st25" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Heliostat 3</text>		</g>
+		<g id="shape1458-846" v:mID="1458" v:groupContext="shape" transform="translate(735.005,-3.94677)">
+			<title>Παραλληλόγραμμο.1458</title>
+			<desc>Heliostat 8</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="39.189" cy="447.874" width="78.38" height="68.0315"/>
+			<path d="M0 481.89 L70.54 481.89 L78.38 413.86 L7.84 413.86 L0 481.89 Z" class="st24"/>
+			<text x="8.53" y="452.07" class="st25" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Heliostat 8</text>		</g>
+		<g id="shape1459-849" v:mID="1459" v:groupContext="shape" transform="translate(658.47,-3.94677)">
+			<title>Παραλληλόγραμμο.1459</title>
+			<desc>Heliostat 7</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="39.189" cy="447.874" width="78.38" height="68.0315"/>
+			<path d="M0 481.89 L70.54 481.89 L78.38 413.86 L7.84 413.86 L0 481.89 Z" class="st24"/>
+			<text x="8.53" y="452.07" class="st25" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Heliostat 7</text>		</g>
+		<g id="shape1460-852" v:mID="1460" v:groupContext="shape" transform="translate(578.249,-3.94677)">
+			<title>Παραλληλόγραμμο.1460</title>
+			<desc>Heliostat 6</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="39.189" cy="447.874" width="78.38" height="68.0315"/>
+			<path d="M0 481.89 L70.54 481.89 L78.38 413.86 L7.84 413.86 L0 481.89 Z" class="st24"/>
+			<text x="8.53" y="452.07" class="st25" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Heliostat 6</text>		</g>
+		<g id="shape1461-855" v:mID="1461" v:groupContext="shape" transform="translate(498.029,-3.94677)">
+			<title>Παραλληλόγραμμο.1461</title>
+			<desc>Heliostat 5</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="39.189" cy="447.874" width="78.38" height="68.0315"/>
+			<path d="M0 481.89 L70.54 481.89 L78.38 413.86 L7.84 413.86 L0 481.89 Z" class="st24"/>
+			<text x="8.53" y="452.07" class="st25" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Heliostat 5</text>		</g>
+	</g>
+</svg>
