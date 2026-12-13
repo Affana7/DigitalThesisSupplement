@@ -279,6 +279,13 @@ h1 {
   font-size: 0.95rem;
 }
 
+.hero-facts b span {
+    display: inline;
+    margin-top: 0;
+    color: inherit;
+    font-size: inherit;
+}
+
 .poster {
   margin: 0;
 }
@@ -357,7 +364,7 @@ section {
 .film-grid {
   display: grid;
   gap: 1.25rem;
-  margin-top: 2.5rem;
+  margin-top: 0rem;
 }
 
 .plates,
@@ -373,7 +380,7 @@ section {
 
 .plate.inset,
 .block .plate {
-  margin-top: 2.5rem;
+  margin-top: 0rem;
 }
 
 .plate {
@@ -411,6 +418,77 @@ section {
   aspect-ratio: 1 / 1;
   border: 0;
   background: #fff;
+}
+
+.ray-sync-control {
+  margin-top: 1.6rem;
+}
+
+.switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  cursor: pointer;
+  user-select: none;
+  color: var(--fg);
+  font-size: 0.95rem;
+}
+
+.switch input {
+  position: absolute;
+  opacity: 0;
+  width: 52px;
+  height: 32px;
+  margin: 0;
+}
+
+.switch-track {
+  position: relative;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 32px;
+  border-radius: 16px;
+  background: #dadce0;
+  transition: background 0.2s ease;
+}
+
+.switch-track::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease;
+}
+
+.switch input:checked + .switch-track {
+  background: #1a73e8;
+}
+
+.switch input:checked + .switch-track::after {
+  transform: translateX(20px);
+}
+
+.switch input:focus-visible + .switch-track {
+  outline: 2px solid #1a73e8;
+  outline-offset: 3px;
+}
+
+html[data-theme="dark"] .switch-track {
+  background: #5f6368;
+}
+
+html[data-theme="dark"] .switch input:checked + .switch-track {
+  background: #8ab4f8;
+}
+
+html[data-theme="dark"] .switch input:checked + .switch-track::after {
+  background: #202124;
 }
 
 .compare {
@@ -803,20 +881,24 @@ figure:has(.player) figcaption {
   margin-bottom: 50px;
 }
 
-#field .player {
-  aspect-ratio: 16 / 7;
+#field figure {
   width: 100%;
+  margin: 30px auto;
 }
 
-#field figure {
-  margin-left: +150px;
-  margin-right: +150px;
+#field figcaption {
+  width: 100%;
+  max-width: 150vh;
+  margin: 10px auto;
 }
 
 #field .player {
   aspect-ratio: 16 / 9;
   width: 100%;
+  max-width: 150vh;
+  margin: 10px auto;
 }
+
 .stat b small {
   font-size: 0.3em;
   font-weight: 400;

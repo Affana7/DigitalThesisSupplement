@@ -154,8 +154,8 @@
             <span data-lang="en">The production line stays. The field goes to the quarry.</span>
           </h2>
           <p class="prose">
-            <span data-lang="el">Το αμφιθεατρικό σχήμα του λατομείου επιτρέπει την τοποθέτηση ηλιοστατών σε κάθε σκαλί εξαλείφοντας από περιορισμούς λόγω εμπόδισης και σκίασης. Αυτή η προσαρμοσμένη, στη μορφολογία του εδάφους προσέγγιση, επέτρεψε την τοποθέτηση 2.885 ηλιοστατών, έναντι 598 ηλιοστατών στη συμβατική επίπεδη διάταξη του SolarPILOT.</span>
-            <span data-lang="en">The amphitheatrical layout of the quarry allows heliostats to be installed on each terrace, eliminating constraints associated with blocking and shading.This terrain-adaptive approach enabled the placement of 2,885 heliostats, compared with 598 heliostats in the conventional flat-terrain SolarPILOT layout.</span>
+            <span data-lang="el">Στον χώρο του εργοστασίου δεν υπάρχει επαρκής έκταση για την εγκατάσταση χιλιάδων κατόπτρων. Το παλαιό λατομείο, που βρίσκεται πάνω από το εργοστάσιο, διαθέτει έκταση 31,8 εκταρίων. Για τον λόγο αυτό, προτείνεται η αξιοποίησή του ως ηλιοστατικού πεδίου, με την εγκατάσταση κατόπτρων διαστάσεων 10×10 m. Στη βασική διάταξη (Opt0), ως ηλιακός πύργος αξιοποιείται ο ίδιος ο ασβεστοποιητής.</span>
+            <span data-lang="en">There is insufficient space within the factory premises to accommodate thousands of heliostats. The old quarry, located above the factory, covers an area of 31.8 hectares. Therefore, it is proposed to utilize the quarry as a heliostat field, with the installation of 10×10 m mirrors. In the baseline layout (Opt0), the calciner itself serves as the receiver tower.</span>
           </p>
         </div>
         <gmp-map-3d
@@ -181,6 +181,10 @@
         <span data-lang="el">Η ιδιομορφία του εδάφους μεγαλώνει το ηλιοστατικο πεδίο.</span>
         <span data-lang="en">The terrain morphology increase the size of the heliostat field.</span>
       </h2>
+      <p class="prose">
+        <span data-lang="el">Το αμφιθεατρικό σχήμα του λατομείου επιτρέπει την τοποθέτηση ηλιοστατών σε κάθε σκαλί εξαλείφοντας από περιορισμούς λόγω εμπόδισης και σκίασης. Αυτή η προσαρμοσμένη, στη μορφολογία του εδάφους προσέγγιση, επέτρεψε την τοποθέτηση 2.885 ηλιοστατών, έναντι 598 ηλιοστατών στη συμβατική επίπεδη διάταξη του SolarPILOT.</span>
+        <span data-lang="en">The amphitheatrical layout of the quarry allows heliostats to be installed on each terrace, eliminating constraints associated with blocking and shading.This terrain-adaptive approach enabled the placement of 2,885 heliostats, compared with 598 heliostats in the conventional flat-terrain SolarPILOT layout.</span>
+      </p>
       <div class="stats">
         <article class="stat">
           <b><span data-lang="el">3.486<small>ηλιοστάτες</small></span><span data-lang="en">3,486<small>heliostats</small></span></b>
@@ -526,6 +530,13 @@
         <span data-lang="el">Στην Opt0, το SolTrace ακολουθεί τις ακτίνες και μετράει την ακτινοβολία πάνω από το πεδίο. Πάνω από ένα όριο, η διέλευση πουλιών δεν είναι ασφαλής. Η εκτενής περίληψη μετρά ένα εκατομμύριο ακτίνες και κρατά το αποτέλεσμα ως πυκνότητα ακτίνων, όχι ως W/m².</span>
         <span data-lang="en">On Opt0, SolTrace follows the rays and measures the light above the field. Past a threshold, the air is unsafe for birds. The extended summary counts one million rays and keeps the result as a ray density, rather than as W/m².</span>
       </p>
+      <div class="ray-sync-control">
+        <label class="switch">
+          <input type="checkbox" id="raySync" checked>
+          <span class="switch-track" aria-hidden="true"></span>
+          <span>Synchronize 3D view</span>
+        </label>
+      </div>
       <div class="plates">
         <figure class="plate">
           <iframe class="ray-frame" src="plots/solar_ray_trace.html" title="Ιχνηλάτηση ακτίνων προς τον δέκτη." data-alt-el="Ιχνηλάτηση ακτίνων προς τον δέκτη." data-alt-en="Ray paths toward the receiver." loading="lazy"></iframe>
@@ -567,5 +578,6 @@
   </footer>
   <script src="js/app.js"></script>
   <script src="js/compare.js"></script>
+  <script src="js/ray-sync.js"></script>
 </body>
 </html>
