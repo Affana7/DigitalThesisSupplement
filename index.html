@@ -144,8 +144,8 @@
 
     <section class="block" id="site">
       <p class="kicker">
-        <span data-lang="el">02 — Ο τόπος</span>
-        <span data-lang="en">02 — The site</span>
+        <span data-lang="el">02 — Τοποθεσία</span>
+        <span data-lang="en">02 — Location</span>
       </p>
       <div class="site-layout">
         <div class="site-text">
@@ -178,13 +178,17 @@
         <span data-lang="en">03 — Heliostatic Field</span>
       </p>
       <h2>
-        <span data-lang="el">Η ιδιομορφία του εδάφους μεγαλώνει το ηλιοστατικο πεδίο.</span>
+        <span data-lang="el">Η ιδιομορφία του εδάφους μεγαλώνει το ηλιοστατικό πεδίο.</span>
         <span data-lang="en">The terrain morphology increase the size of the heliostat field.</span>
       </h2>
       <p class="prose">
-        <span data-lang="el">Το αμφιθεατρικό σχήμα του λατομείου επιτρέπει την τοποθέτηση ηλιοστατών σε κάθε σκαλί εξαλείφοντας από περιορισμούς λόγω εμπόδισης και σκίασης. Αυτή η προσαρμοσμένη, στη μορφολογία του εδάφους προσέγγιση, επέτρεψε την τοποθέτηση 2.885 ηλιοστατών, έναντι 598 ηλιοστατών στη συμβατική επίπεδη διάταξη του SolarPILOT.</span>
-        <span data-lang="en">The amphitheatrical layout of the quarry allows heliostats to be installed on each terrace, eliminating constraints associated with blocking and shading.This terrain-adaptive approach enabled the placement of 2,885 heliostats, compared with 598 heliostats in the conventional flat-terrain SolarPILOT layout.</span>
+        <span data-lang="el">Το αμφιθεατρικό σχήμα του λατομείου επιτρέπει την τοποθέτηση ηλιοστασίων σε κάθε σκαλί εξαλείφοντας από περιορισμούς λόγω εμπόδισης και σκίασης. Αυτή η προσαρμοσμένη, στη μορφολογία του εδάφους προσέγγιση, επιτρέπει την τοποθέτηση 2.885 ηλιοστατών, έναντι 598 ηλιοστατών στη συμβατική επίπεδη διάταξη του SolarPILOT.</span>
+        <span data-lang="en">The amphitheatrical layout of the quarry allows heliostats to be installed on each terrace, eliminating constraints associated with blocking and shading.This terrain-adaptive approach enables the placement of 2,885 heliostats, compared with 598 heliostats in the conventional flat-terrain SolarPILOT layout.</span>
       </p>
+      <ul class="tools">
+            <li>Google Earth Pro</li>
+            <li>Copernicus DEM</li>
+      </ul>
       <div class="stats">
         <article class="stat">
           <b><span data-lang="el">3.486<small>ηλιοστάτες</small></span><span data-lang="en">3,486<small>heliostats</small></span></b>
@@ -218,24 +222,22 @@
 
     <section class="block" id="method">
       <p class="kicker">
-        <span data-lang="el">04 — Πώς υπολογίστηκε</span>
-        <span data-lang="en">04 — How it was calculated</span>
+        <span data-lang="el">04 — Υπολογισμοί</span>
+        <span data-lang="en">04 — Calculation</span>
       </p>
       <h2>
-        <span data-lang="el">Δύο ουρανοί για το ίδιο πεδίο.</span>
-        <span data-lang="en">Two skies for the same field.</span>
+        <span data-lang="el">Προσομοιώσεις με βάση πραγματικά δεδομένα.</span>
+        <span data-lang="en">Simulations according to real data.</span>
       </h2>
       <p class="prose">
-        <span data-lang="el">Πλήρης ηλιοφάνεια, ως άνω όριο. Και η πραγματική ηλιοφάνεια του 2022, ανά 15 λεπτά, από την NREL. Η μέση άμεση ακτινοβολία στο αρχείο είναι 404 W/m². Η πρώτη εκτίμηση είχε υποθέσει 800, και απόδοση πεδίου 95%. Η προσομοίωση βγάζει απόδοση κοντά στο μισό.</span>
-        <span data-lang="en">Clear sky, as an upper bound. And the real sunshine of 2022, every 15 minutes, from NREL. Mean direct irradiance in that file is 404 W/m². The first estimate had assumed 800, and 95% field efficiency. The simulation returns about half of that efficiency.</span>
+        <span data-lang="el">Οι μετεωρολογικές συνθήκες της περιοχής του εργοστασίου της ΑΓΕΤ, για το έτος 2022, εισάγονται στο περιβάλλον προσομοιώσεων CoPylot, με στόχο την αξιολόγηση της ενεργειακής και οπτικής συμπεριφοράς του ηλιοστατικού πεδίου υπό πραγματικές συνθήκες λειτουργίας.</span>
+        <span data-lang="en">The meteorological conditions at the AGET factory site for the year 2022 are imported into the CoPylot simulation environment to evaluate the energy and optical performance of the heliostat field under real operating conditions.</span>
       </p>
       <p class="prose">
-        <span data-lang="el">Το Copylot, το Python API του SolarPilot, τρέχει τις προσομοιώσεις. Στην εκτενή περίληψη κάθε σενάριο περνά από περισσότερες από 300.000 προσομοιώσεις. Οι βελτιστοποιήσεις στηρίζονται στην 21η μέρα κάθε μήνα.</span>
-        <span data-lang="en">Copylot, the Python API of SolarPilot, runs the simulations. In the extended summary each scenario passes through more than 300,000 simulations. The optimizations rest on the 21st day of each month.</span>
+        <span data-lang="el">Συνολικά, εκτελούνται περισσότερες από 500.000 προσομοιώσεις, στο πλαίσιο 18 διαφορετικών συνδυασμών παραμέτρων, οι οποίοι προκύπτουν από τη διαφοροποίηση του ύψους του πύργου, των συνθηκών ηλιοφάνειας και της γεωμετρίας του ηλιοστατικού πεδίου:</span>
+        <span data-lang="en">In total, more than 500,000 simulations are performed across 18 different parameter combinations, resulting from variations in tower height, solar irradiance conditions, and heliostat field geometry:</span>
       </p>
       <ul class="tools">
-        <li>Google Earth Pro</li>
-        <li>Copernicus DEM</li>
         <li>NREL NSRDB</li>
         <li>SolarPilot</li>
         <li>Copylot</li>
@@ -245,36 +247,39 @@
         <article class="step">
           <i>Opt0</i>
           <h3>
-            <span data-lang="el">Ο ασβεστοποιητής</span>
-            <span data-lang="en">The calciner</span>
+            <span data-lang="el">Αρχική διάταξη</span>
+            <span data-lang="en">Default configuration</span>
           </h3>
           <p>
-            <span data-lang="el">Ο πύργος μένει στη γραμμή. Ύψη 50, 100 και 150 m, σε πλήρη και σε πραγματική ηλιοφάνεια.</span>
-            <span data-lang="en">The tower stays on the line. Heights of 50, 100 and 150 m, under a clear sky and under real sunshine.</span>
+            <span data-lang="el">Ο πύργος τοποθετείται στη θέση του ασβεστοποιητή του εργοστασίου.</span>
+            <span data-lang="en">The tower is placed in the factory calciner location.</span>
           </p>
         </article>
         <article class="step">
           <i>Opt1</i>
           <h3>
-            <span data-lang="el">Η θέση του πύργου</span>
-            <span data-lang="en">Where the tower stands</span>
+            <span data-lang="el">Βελτιστοποίηση τοποθεσίας πύργου</span>
+            <span data-lang="en">Tower Location Optimization</span>
           </h3>
           <p>
-            <span data-lang="el">Τυχαία δείγματα και μετά τοπική βελτιστοποίηση. Η θέση είναι 533,8 m ανατολικά και 279,1 m βόρεια του ασβεστοποιητή.</span>
-            <span data-lang="en">Random samples, then a local search. The post is 533.8 m east and 279.1 m north of the calciner.</span>
+            <span data-lang="el">Ο πύργος τοποθετείται στο βέλτιστο σημείο όσο αναφορά την απόδοση του συστήματος</span>
+            <span data-lang="en">The tower is positioned at the optimal location in terms of overall system performance.</span>
           </p>
         </article>
         <article class="step">
           <i>Opt2</i>
           <h3>
-            <span data-lang="el">Το μέγεθος</span>
-            <span data-lang="en">The size</span>
+            <span data-lang="el">Διαστάσεις ηλιοστατών</span>
+            <span data-lang="en">Heliostat dimensions</span>
           </h3>
           <p>
-            <span data-lang="el">Κάθε ηλιοστάτης ξαναμετριέται στην κλίση. Το 4% αλλάζει μέγεθος. Το 96% μένει στα 10 m.</span>
-            <span data-lang="en">Each heliostat is resized on the slope. 4% change size. 96% stay at 10 m.</span>
+            <span data-lang="el">Κάθε ηλιοστάτης ορίζεται στις βέλτιστες διαστάσεις του με βάση την απόδοση του συστήματος.</span>
+            <span data-lang="en">Each heliostat is assigned its optimal dimensions based on overall system performance.</span>
           </p>
         </article>
+        <div class="player" data-vimeo="1067653518" data-title="Linear interpolation"></div>
+        <div class="player" data-vimeo="1067889486" data-title="Linear interpolation"></div>
+        <div class="player" data-vimeo="1251341876" data-title="Linear interpolation"></div>
       </div>
     </section>
 
@@ -467,34 +472,6 @@
       </p>
       <div class="film-grid">
         <figure>
-          <div class="player" data-vimeo="" data-file="WorkInProgress/Γραμμική παρεμβολή.mp4" data-title="Linear interpolation"></div>
-          <figcaption><span data-lang="el">Γραμμική παρεμβολή του υψομέτρου.</span><span data-lang="en">Linear interpolation of the elevation.</span></figcaption>
-        </figure>
-        <figure>
-          <div class="player" data-vimeo="" data-file="WorkInProgress/Opt^1.mp4" data-title="Opt1 search"></div>
-          <figcaption><span data-lang="el">Αναζήτηση θέσης πύργου, Opt1.</span><span data-lang="en">Tower search, Opt1.</span></figcaption>
-        </figure>
-        <figure>
-          <div class="player" data-vimeo="" data-file="WorkInProgress/Opt^1_zeros.mp4" data-title="Opt1 from a zeroed field"></div>
-          <figcaption><span data-lang="el">Η ίδια αναζήτηση, από μηδενισμένο πεδίο.</span><span data-lang="en">The same search, from a zeroed field.</span></figcaption>
-        </figure>
-        <figure>
-          <div class="player" data-vimeo="" data-file="WorkInProgress/Περιήγηση T.Opt.mp4" data-title="Tour of the optimized tower"></div>
-          <figcaption><span data-lang="el">Περιήγηση με τον βελτιστοποιημένο πύργο.</span><span data-lang="en">A tour with the optimized tower.</span></figcaption>
-        </figure>
-        <figure>
-          <div class="player" data-vimeo="" data-file="WorkInProgress/Templates.mp4" data-title="Heliostat size templates"></div>
-          <figcaption><span data-lang="el">Πρότυπα μεγέθους ηλιοστατών, Opt2.</span><span data-lang="en">Heliostat size templates, Opt2.</span></figcaption>
-        </figure>
-        <figure>
-          <div class="player" data-vimeo="" data-file="WorkInProgress/21-06-2022 Opt0,1 efficiency.mp4" data-title="Opt0 and Opt1 efficiency"></div>
-          <figcaption><span data-lang="el">Απόδοση Opt0 και Opt1, 21 Ιουνίου 2022.</span><span data-lang="en">Opt0 and Opt1 efficiency, 21 June 2022.</span></figcaption>
-        </figure>
-        <figure>
-          <div class="player" data-vimeo="" data-file="WorkInProgress/General.mp4" data-title="The field in operation"></div>
-          <figcaption><span data-lang="el">Το πεδίο σε λειτουργία.</span><span data-lang="en">The field in operation.</span></figcaption>
-        </figure>
-        <figure>
           <div class="player" data-vimeo="" data-file="WorkInProgress/General+.mp4" data-title="Efficiency"></div>
           <figcaption><span data-lang="el">Απόδοση πεδίου και δέκτη.</span><span data-lang="en">Field and receiver efficiency.</span></figcaption>
         </figure>
@@ -539,14 +516,14 @@
       </div>
       <div class="plates">
         <figure class="plate">
-          <iframe class="ray-frame" src="plots/solar_ray_trace.html" title="Ιχνηλάτηση ακτίνων προς τον δέκτη." data-alt-el="Ιχνηλάτηση ακτίνων προς τον δέκτη." data-alt-en="Ray paths toward the receiver." loading="lazy"></iframe>
+          <iframe class="ray-frame" src="plots/solar_ray_trace_cdn.html" title="Ιχνηλάτηση ακτίνων προς τον δέκτη." data-alt-el="Ιχνηλάτηση ακτίνων προς τον δέκτη." data-alt-en="Ray paths toward the receiver." loading="lazy"></iframe>
           <figcaption>
             <span data-lang="el">Ακτίνες από το πεδίο προς τον δέκτη.</span>
             <span data-lang="en">Rays from the field toward the receiver.</span>
           </figcaption>
         </figure>
         <figure class="plate">
-          <iframe class="ray-frame" src="plots/solar_ray_matrix.html" title="Μήτρα πυκνότητας ακτίνων πάνω από το πεδίο." data-alt-el="Μήτρα πυκνότητας ακτίνων πάνω από το πεδίο." data-alt-en="Ray-density matrix above the field." loading="lazy"></iframe>
+          <iframe class="ray-frame" src="plots/solar_ray_matrix_cdn.html" title="Διάγραμμα πυκνότητας ακτίνων πάνω από το πεδίο." data-alt-el="Μήτρα πυκνότητας ακτίνων πάνω από το πεδίο." data-alt-en="Ray-density matrix above the field." loading="lazy"></iframe>
           <figcaption>
             <span data-lang="el">Πυκνότητα ακτίνων. Εκεί σχηματίζονται οι ζώνες χωρίς πτήση.</span>
             <span data-lang="en">Ray density. That is where the no-flight zones form.</span>
