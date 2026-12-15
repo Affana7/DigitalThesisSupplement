@@ -364,13 +364,13 @@ section {
 .film-grid {
   display: grid;
   gap: 1.25rem;
-  margin-top: 0rem;
+  margin-top: 1rem;
 }
 
 .plates,
 .skies,
 .film-grid {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  grid-template-columns: 1fr minmax(0, 1fr) minmax(0, 1fr);
 }
 
 .steps {
@@ -497,6 +497,8 @@ html[data-theme="dark"] .switch input:checked + .switch-track::after {
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
   margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+
 }
 
 .compare-pane {
@@ -631,8 +633,10 @@ html[data-theme="dark"] .switch input:checked + .switch-track::after {
   font-size: 0.9rem;
 }
 
+.sky {margin-right: max(1rem)}
+
 .sky h3 {
-  margin: 0 0 0.3rem;
+  margin: 0 0 max(0.5rem);
   font-size: 1.3rem;
   font-weight: 500;
 }
@@ -652,7 +656,7 @@ html[data-theme="dark"] .switch input:checked + .switch-track::after {
 .spec td,
 .height th,
 .height td {
-  padding: 0.9rem 0.5rem 0.9rem 0;
+  padding: 0.5rem 0.5rem 0.5rem 0;
   border-bottom: 1px solid var(--line);
   font-weight: 400;
   text-align: left;
@@ -904,4 +908,12 @@ figure:has(.player) figcaption {
   font-weight: 400;
   margin-left: 5px;
   letter-spacing: 0.00em;
+}
+
+#numbers .prose {
+  display: flex;
+  margin-top: 1rem;
+  align-items: start;
+  text-align: left;
+  margin-right: max(40px);
 }

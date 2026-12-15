@@ -1,12 +1,12 @@
 (function () {
   var skies = {
     clear: { el: "Πλήρης ηλιοφάνεια", en: "Clear sky" },
-    real: { el: "Πραγματική ηλιοφάνεια", en: "2022 sunshine" }
+    real: { el: "Πραγματική ηλιοφάνεια (R)", en: "Real sky" }
   };
   var layouts = {
     Opt0: { el: "Πύργος στον ασβεστοποιητή", en: "Tower at the calciner" },
-    Opt1: { el: "Βέλτιστη θέση πύργου", en: "Best tower site" },
-    Opt2: { el: "Βέλτιστη θέση και μέγεθος", en: "Best site and mirror size" }
+    Opt1: { el: "Βέλτιστη θέση πύργου", en: "Best tower location" },
+    Opt2: { el: "Βέλτιστη θέση πύργου και μέγεθος ηλιοστατών", en: "Best tower location and helio size" }
   };
 
   function scenario(id, opt, sky, height, pifTj, pifDemand, pifTco2, pifEmit, parTj, parDemand, parTco2, parEmit, ratio) {
@@ -54,14 +54,14 @@
 
   var rows = [
     { el: "Ενέργεια στο πεδίο", en: "Energy on the field", key: "pifTj", unit: "TJ" },
-    { el: "Μερίδιο ζήτησης", en: "Share of demand", key: "pifDemand", unit: "%" },
-    { el: "Τόνοι CO₂ από το πεδίο", en: "Field, tonnes of CO₂", key: "pifTco2", unit: "t" },
-    { el: "Μερίδιο εκπομπών", en: "Share of emissions", key: "pifEmit", unit: "%" },
+    { el: "Μερίδιο ζήτησης (πεδίο)", en: "Share of demand (field)", key: "pifDemand", unit: "%" },
+    { el: "Μείωση εκπομπών tCO₂ (πεδίο)", en: "Reduction in tCO₂ (field)", key: "pifTco2", unit: "tons" },
+    { el: "Μερίδιο εκπομπών (πεδίο)", en: "Share of emissions (field)", key: "pifEmit", unit: "%" },
     { el: "Ενέργεια στον δέκτη", en: "Energy at the receiver", key: "parTj", unit: "TJ" },
-    { el: "Μερίδιο ζήτησης", en: "Share of demand", key: "parDemand", unit: "%" },
-    { el: "Τόνοι CO₂ από τον δέκτη", en: "Receiver, tonnes of CO₂", key: "parTco2", unit: "t" },
-    { el: "Μερίδιο εκπομπών", en: "Share of emissions", key: "parEmit", unit: "%" },
-    { el: "Δέκτης προς πεδίο", en: "Receiver over field", key: "ratio", unit: "%" }
+    { el: "Μερίδιο ζήτησης (δέκτης)", en: "Share of demand (receiver)", key: "parDemand", unit: "%" },
+    { el: "Μείωση εκπομπών tCO₂ (δέκτης)", en: "Reduction in tCO₂ (receiver)", key: "parTco2", unit: "tons" },
+    { el: "Μερίδιο εκπομπών (δέκτης)", en: "Share of emissions (receiver)", key: "parEmit", unit: "%" },
+    { el: "Ενέργεια δέκτη προς ενέργεια πεδίου", en: "Receiver over field", key: "ratio", unit: "%" }
   ];
 
   function lang() {
