@@ -367,10 +367,13 @@ section {
   margin-top: 1rem;
 }
 
-.plates,
 .skies,
 .film-grid {
   grid-template-columns: 1fr minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.plates {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
 }
 
 .steps {
@@ -399,7 +402,7 @@ section {
 }
 
 .plate figcaption {
-  margin: 0.7rem 0.25rem 0;
+  margin: 0.7rem 0.25rem;
   color: var(--muted);
   font-size: 0.9rem;
 }
