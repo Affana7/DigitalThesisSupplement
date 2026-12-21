@@ -810,6 +810,10 @@ figure:has(.player) figcaption {
   }
 }
 
+  .height-showcase {
+    grid-template-columns: 1fr;
+  }
+
 @media (max-width: 640px) {
   .height {
     display: block;
@@ -919,4 +923,73 @@ figure:has(.player) figcaption {
   align-items: start;
   text-align: left;
   margin-right: max(40px);
+}
+
+/* Εναλλαγή βίντεο */
+
+.height-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.height-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  min-width: 0;
+}
+
+/* Orange buttons */
+.efficiency-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.efficiency-option {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.efficiency-option:hover,
+.efficiency-option.active {
+  background: var(--sun);
+  border-color: var(--sun);
+  color: var(--chip-on);
+}
+
+/* Green video */
+.efficiency-figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.efficiency-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.efficiency-video iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: 0;
+}
+
+.efficiency-figure figcaption {
+  margin-top: 0.6rem;
+  text-align: center;
 }
