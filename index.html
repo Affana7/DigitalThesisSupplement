@@ -42,11 +42,10 @@
     <a class="brand" href="#top">ΗΘΣ</a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#work"><span data-lang="el">Ιδέα</span><span data-lang="en">Idea</span></a>
+      <a href="#site"><span data-lang="el">Τόπος</span><span data-lang="en">Site</span></a>
       <a href="#field"><span data-lang="el">Πεδίο</span><span data-lang="en">Field</span></a>
       <a href="#method"><span data-lang="el">Μέθοδος</span><span data-lang="en">Method</span></a>
-      <a href="#numbers"><span data-lang="el">Νούμερα</span><span data-lang="en">Numbers</span></a>
-      <a href="#compare"><span data-lang="el">Σύγκριση</span><span data-lang="en">Compare</span></a>
-      <a href="#films"><span data-lang="el">Ταινίες</span><span data-lang="en">Films</span></a>
+      <a href="#numbers"><span data-lang="el">Νούμερα</span><span data-lang="en">Results</span></a>
       <a href="#close"><span data-lang="el">Μετά</span><span data-lang="en">After</span></a>
     </nav>
     <div class="lang" role="group" aria-label="Language">
@@ -223,7 +222,7 @@
     <section class="block" id="method">
       <p class="kicker">
         <span data-lang="el">04 — Υπολογισμοί</span>
-        <span data-lang="en">04 — Calculation</span>
+        <span data-lang="en">04 — Calculations</span>
       </p>
       <h2>
         <span data-lang="el">Προσομοιώσεις με βάση πραγματικά δεδομένα.</span>
@@ -277,16 +276,16 @@
             <span data-lang="en">Each heliostat is assigned its optimal dimensions based on overall system performance.</span>
           </p>
         </article>
-        <div class="player" data-vimeo="1067653518" data-title="Linear interpolation"></div>
-        <div class="player" data-vimeo="1067889486" data-title="Linear interpolation"></div>
-        <div class="player" data-vimeo="1251341876" data-title="Linear interpolation"></div>
+        <div class="player" data-vimeo="1067653518" data-title="Opt0 simulation"></div>
+        <div class="player" data-vimeo="1067889486" data-title="Opt1 sci.py"></div>
+        <div class="player" data-vimeo="1251341876" data-title="Opt2"></div>
       </div>
     </section>
 
     <section class="block" id="numbers">
       <p class="kicker">
-        <span data-lang="el">05 — Αποτελέσματα</span>
-        <span data-lang="en">05 — Results</span>
+        <span data-lang="el">05 A — Αποτελέσματα</span>
+        <span data-lang="en">05 A — Results</span>
       </p>
       <h2>
         <span data-lang="el">Δεκαοκτώ σενάρια ηλιοστατικού πεδίου και πύργου.</span>
@@ -449,20 +448,13 @@
           <figcaption><span data-lang="el" id="efficiencyCaptionEL">Συνολική απόδοση.</span><span data-lang="en" id="efficiencyCaptionEN">Total efficiency.</span></figcaption>
         </figure>
       </div>
-    </section>
-
-    <section class="block" id="close">
-      <p class="kicker">
-        <span data-lang="el">06 — Πανίδα</span>
-        <span data-lang="en">06 — Wildlife</span>
-      </p>
-      <h2>
-        <span data-lang="el">Το φως που δεν πέφτει στον πύργο μένει στον αέρα.</span>
-        <span data-lang="en">Light that misses the tower stays in the air.</span>
-      </h2>
+      <h3 class="subhead">
+        <span data-lang="el">Η ακτινοβολία συγκεντρώνεται στον πύργο.</span>
+        <span data-lang="en">Solar radiation converges on the tower.</span>
+      </h3>
       <p class="prose">
-        <span data-lang="el">Στην Opt0, το SolTrace ακολουθεί τις ακτίνες και μετράει την ακτινοβολία πάνω από το πεδίο. Πάνω από ένα όριο, η διέλευση πουλιών δεν είναι ασφαλής. Η εκτενής περίληψη μετρά ένα εκατομμύριο ακτίνες και κρατά το αποτέλεσμα ως πυκνότητα ακτίνων, όχι ως W/m².</span>
-        <span data-lang="en">On Opt0, SolTrace follows the rays and measures the light above the field. Past a threshold, the air is unsafe for birds. The extended summary counts one million rays and keeps the result as a ray density, rather than as W/m².</span>
+        <span data-lang="el">Για το σενάριο Opt0, προσομοιώνεται μέσω της τεχνικής ray tracing η διάδοση της ηλιακής ακτινοβολίας, η οποία αναπαριστάται από 1 εκατομμύριο ακτίνες που προσπίπτουν στο πεδίο. Μέσω της χωρικής κυβοποίησης του πεδίου υπολογίζεται η κατανομή της ακτινοβόλησης, επιτρέποντας τον εντοπισμό δυνητικά επικίνδυνων ζωνών.</span>
+        <span data-lang="en">For the Opt0 scenario, the propagation of solar radiation is simulated using ray tracing, representing sunlight as 1 million rays incident on the field. Through voxelization of the field, the irradiance distribution is calculated, enabling the identification of potentially hazardous zones.</span>
       </p>
       <div class="ray-sync-control">
         <label class="switch">
@@ -482,15 +474,18 @@
         <figure class="plate">
           <iframe class="ray-frame" src="plots/solar_ray_matrix_cdn.html" title="Διάγραμμα πυκνότητας ακτίνων πάνω από το πεδίο." data-alt-el="Μήτρα πυκνότητας ακτίνων πάνω από το πεδίο." data-alt-en="Ray-density matrix above the field." loading="lazy"></iframe>
           <figcaption>
-            <span data-lang="el">Πυκνότητα ακτίνων. Εκεί σχηματίζονται οι ζώνες χωρίς πτήση.</span>
-            <span data-lang="en">Ray density. That is where the no-flight zones form.</span>
+              <span data-lang="el">Πυκνότητα ακτίνων. Οι περιοχές υψηλής συγκέντρωσης υποδεικνύουν τις επικίνδυνες ζώνες πτήσης. Η απεικόνιση εκφράζει την πυκνότητα ακτίνων και όχι την ακτινοβόληση (W/m²).</span>
+              <span data-lang="en">Ray density. Regions of high ray concentration indicate potentially hazardous flight zones. The visualization represents ray density, not irradiance (W/m²).</span>
           </figcaption>
         </figure>
       </div>
-      <h3 class="subhead">
+    </section>
+
+    <section class="block" id="close">
+      <h2 class="subhead">
         <span data-lang="el">Ένα λατομείο λογαριάζεται με το ανάγλυφό του.</span>
         <span data-lang="en">A quarry is counted with its terrain.</span>
-      </h3>
+      </h2>
       <p class="prose">
         <span data-lang="el">Η ίδια διάταξη μπορεί να ξαναδεί κεκλιμένες θέσεις και αλλού. Για την ΑΓΕΤ μένει η οικονομοτεχνική μελέτη, ο δέκτης, η αποθήκευση και ο τρόπος που η θερμότητα μπαίνει στη γραμμή. Σε πλήρη ηλιοφάνεια, η Opt2 με πύργο 50 m μπορεί να αποφύγει το 5,5% των ετήσιων εκπομπών του εργοστασίου.</span>
         <span data-lang="en">The same layout can look again at sloping sites elsewhere. For AGET, what remains is the techno-economic study, the receiver, storage, and the way the heat enters the line. Under a clear sky, Opt2 with a 50 m tower can avoid 5.5% of the plant’s annual emissions.</span>
