@@ -319,13 +319,6 @@ section {
   font-size: clamp(2.2rem, 5vw, 4.6rem);
 }
 
-.block:last-child {
-  padding-top: clamp(4.5rem, 12vh, 8rem);
-  padding-bottom: clamp(2.5rem, 12vh, 8rem);
-  padding-left: var(--pad);
-  padding-right: var(--pad);
-}
-
 .prose {
   max-width: min(38rem, 100%);
   margin: 1.4rem 0 0;
@@ -769,8 +762,18 @@ figure:has(.player) figcaption {
   min-width: 0;
 }
 
+.lastblock {
+  padding: 0 var(--pad) 2rem;
+}
+
+.lastblock h2 {
+  margin: 0;
+  max-width: 14em;
+  font-size: clamp(2.2rem, 5vw, 4.6rem);
+}
+
 .site-footer {
-  padding: 2.5rem var(--pad) 3rem;
+  padding: 2rem var(--pad) 2rem;
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 0.95rem;
@@ -783,6 +786,41 @@ figure:has(.player) figcaption {
 .site-footer strong {
   color: var(--fg);
   font-weight: 500;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  flex-shrink: 0;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  color: var(--fg);
+}
+
+.social-links img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.footer-text {
+  flex: 1;
 }
 
 @media (max-width: 900px) {
