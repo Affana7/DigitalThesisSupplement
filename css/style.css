@@ -772,6 +772,11 @@ figure:has(.player) figcaption {
   font-size: clamp(2.2rem, 5vw, 4.6rem);
 }
 
+.lastblock a {
+  color: var(--sun);
+  text-decoration: none;
+}
+
 .site-footer {
   padding: 2rem var(--pad) 2rem;
   border-top: 1px solid var(--line);
