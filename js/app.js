@@ -1,8 +1,8 @@
 (function () {
   var key = "hts-lang-v2";
   var titles = {
-    el: "Ηλιοστάτες στο παλαιό λατομείο — Αθανάσιος Κυνηγός",
-    en: "Heliostats on the old quarry — Athanasios Kynigos"
+    el: "Ηλιακή θερμότητα για την βιομηχανία — Αθανάσιος Κυνηγός",
+    en: "Reimagining Industrial Heat — Athanasios Kynigos"
   };
 
   function applyLang(lang) {
